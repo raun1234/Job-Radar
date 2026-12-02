@@ -1,91 +1,51 @@
 # Job Radar
 
-Run: 2026-12-01T03:31:57.154334+00:00
+Run: 2026-12-02T11:33:31.730170+00:00
 
-Companies: 304 checked, 289 connected, 15 failed
-Estimated spend this run: $0.0711
+Companies: 304 checked, 287 connected, 17 failed
+Estimated spend this run: $0.0337
 
-## New this run (10)
+## New this run (5)
 
-### 71 -- Product Marketing Manager -ZPA @ Zscaler (Santa Clara, California, USA) (deprioritized company)
-**Worth Applying** -- Strong GTM and growth credentials in SaaS, but cybersecurity domain depth and direct enterprise security PMM experience are gaps that require positioning work.
-[View posting](https://job-boards.greenhouse.io/zscaler/jobs/5304061007)
+### 71 -- Product Marketing Manager, Dropbox Platform @ Dropbox (Remote - US: Select locations)
+**Worth Applying** -- Strong GTM and positioning chops, but lacks infrastructure/developer-platform depth and B2B SaaS sales-led motion experience needed for this technical IC5 role.
+[View posting](https://jobs.dropbox.com/listing/8412492?gh_jid=8412492)
 
-- Top signal: 8+ years proven GTM ownership with quantified funnel lifts (38% CAC, 40% retention) and cross-functional team leadership at scale (60+ member teams, P&L across 5 markets).
-- Biggest gap: No demonstrated experience in enterprise cybersecurity, security operations, or zero trust messaging; EdTech D2C positioning may not resonate with Zscaler's enterprise-first narrative.
-- Missing keywords: cybersecurity, zero trust architecture, SASE, enterprise security, threat modeling, compliance/regulatory messaging
+- Top signal: P&L ownership across 5 markets + proven ability to redesign GTM positioning for 25% sales lift directly translates to Dropbox's need to establish DBX Platform in emerging infrastructure market.
+- Biggest gap: Zero experience with developer platforms, infrastructure GTM, or B2B SaaS sales motions; EdTech D2C is a material domain shift that MBA coursework alone cannot bridge.
+- Missing keywords: developer relations, infrastructure/cloud platforms, B2B SaaS sales-led motion, API/developer-first GTM, pricing and packaging strategy
 
-### 68 -- Partner Manager - Remote (Boston) @ Jobgether (Boston, MA)
-**Worth Applying** -- Strong GTM and international expansion pedigree, but Partner Manager role requires channel-specific expertise and LATAM market knowledge candidate lacks.
-[View posting](https://jobs.lever.co/jobgether/62e712f3-a2c8-4a7b-8bcb-6a090c13970d)
+### 52 -- Customer Marketing Manager, Enterprise Tech @ Anthropic (San Francisco, CA | New York City, NY)
+**Stretch** -- Strong GTM and growth foundation, but lacks direct customer marketing, storytelling, and enterprise co-marketing execution experience.
+[View posting](https://job-boards.greenhouse.io/anthropic/jobs/5497271008)
 
-- Top signal: International multi-market GTM ownership (US, UK, Middle East) + P&L accountability across 5 city markets demonstrates ability to define and execute regional commercial strategy with limited central support.
-- Biggest gap: No demonstrated experience recruiting, onboarding, or scaling reseller/partner channels; workflow automation product and LATAM market are both outside candidate's EdTech domain.
-- Missing keywords: reseller channel management, partner recruitment and onboarding, LATAM market expertise, channel enablement programs, partner profitability optimization
+- Top signal: P&L ownership, cross-functional leadership, and ability to redesign GTM positioning and messaging at scale show strategic maturity and stakeholder management.
+- Biggest gap: No demonstrated experience owning customer marketing, landing public customer stories, or managing co-marketing campaigns with large enterprise brands.
+- Missing keywords: customer marketing, customer storytelling, case studies, co-marketing partnerships, interviewing and narrative development, enterprise brand/comms/legal approvals, customer testimonials, thought leadership positioning
 
-### 68 -- Product Marketing Manager - ThreatLabz @ Zscaler (Santa Clara, California, USA) (deprioritized company)
-**Worth Applying** -- Strong GTM and positioning track record, but security/threat intelligence domain experience and direct PMM title gap create material uncertainty.
-[View posting](https://job-boards.greenhouse.io/zscaler/jobs/5304063007)
+### 51 -- GTM Lead @ Talentpluto ()
+**Stretch** -- Strong GTM foundation but sponsorship requirement and vague posting details create meaningful friction for early-stage hiring.
+[View posting](https://apply.workable.com/j/53C7483ABB)
 
-- Top signal: Proven ability to redesign GTM positioning and messaging for 3+ regions, with quantified sales lift; cross-functional launch execution at scale.
-- Biggest gap: No visible cybersecurity or threat research domain experience; EdTech D2C motion differs sharply from enterprise security buyer selling to CISOs and analysts.
-- Missing keywords: threat intelligence, analyst relations, media partnerships, cybersecurity positioning, content strategy
+- Top signal: 8+ years GTM strategy and P&L ownership at scale (150M+ user platform, 5-city market accountability) with quantified funnel wins (38% CAC lift, 27% conversion gains).
+- Biggest gap: Posting provides no detail on company stage, GTM priorities, or sponsorship appetite; candidate's EdTech-only background creates domain credibility gap for HR tech buyer.
+- Missing keywords: talent acquisition platform specifics, B2B SaaS GTM motion, enterprise sales cycle, HR tech competitive landscape, visa sponsorship confirmation
 
-### 68 -- Product Marketing Manager, Ecosystem @ Okta (San Francisco, CA, United States)
-**Worth Applying** -- Strong GTM and growth foundation with proven P&L ownership, but lacks direct cybersecurity/identity domain depth and partner ecosystem marketing specificity.
-[View posting](https://www.okta.com/company/careers/opportunity/8407547?gh_jid=8407547)
+### 51 -- Product Marketing Manager @ Talentpluto ()
+**Stretch** -- Strong GTM and growth experience, but PMM-specific positioning lacks depth; sponsorship requirement is high-risk for small startup context.
+[View posting](https://apply.workable.com/j/FBC1C8DAF3)
 
-- Top signal: 8+ years GTM and growth leadership with P&L ownership and cross-functional execution at scale; proven ability to translate technical complexity into positioning and messaging.
-- Biggest gap: Zero domain experience in cybersecurity, identity, or partner/developer ecosystems; EdTech GTM does not credibly bridge to Okta's ISV, integrations, and security-first narrative.
-- Missing keywords: Cybersecurity or identity management domain, ISV or partner ecosystem marketing, Developer-facing or API marketing, Integration platform (OIN, marketplace) experience, AI security or emerging standards narrative
+- Top signal: P&L ownership across 5 markets and 38% customer acquisition lift demonstrates commercial acumen and GTM execution at scale.
+- Biggest gap: Visa sponsorship requirement is high-friction for small startup; profile is BD/Growth-primary, not PMM-primary, and lacks HR-tech or B2B SaaS context.
+- Missing keywords: product launch campaign ownership, sales collateral & messaging deck creation, HR-tech or B2B SaaS domain knowledge, buyer persona development, competitive win/loss analysis
 
-### 68 -- Lifecycle Marketing Manager, Retention and Integrated Campaigns @ Brex (Seattle, Washington, United States)
-**Worth Applying** -- Strong lifecycle and funnel optimization chops, but lacks direct email/multi-channel campaign orchestration experience and creative/messaging ownership at scale.
-[View posting](https://www.brex.com/careers/8965546002?gh_jid=8965546002)
+### 48 -- Senior Partner Manager @ Gusto (Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid)
+**Stretch** -- Strong GTM and growth credentials, but Partner Manager role requires deep accounting/channel expertise and relationship management focus that candidate lacks.
+[View posting](https://job-boards.greenhouse.io/gusto/jobs/8396208)
 
-- Top signal: Day-14 churn cliff discovery and 40% retention lift at PlanetSpark shows retention instinct; CRM-based segmentation and 27% conversion uplift prove data-driven targeting.
-- Biggest gap: No evidence of leading integrated email/in-product/push campaigns or owning creative briefs—role emphasizes channel orchestration and messaging translation, not Raunak's GTM positioning + growth funnel strength.
-- Missing keywords: email marketing platform, multi-channel orchestration, creative messaging ownership, holdout/incrementality testing, lifecycle automation workflows
-
-### 68 -- Lifecycle Marketing Manager, Retention and Integrated Campaigns @ Brex (San Francisco, California, United States)
-**Worth Applying** -- Strong retention and funnel optimization pedigree, but lifecycle marketing focus and B2B SaaS fintech depth gap require a case-building narrative.
-[View posting](https://www.brex.com/careers/8965506002?gh_jid=8965506002)
-
-- Top signal: Diagnosed and fixed a 30% funnel leak via GTM redesign and deployed a churn intervention that improved retention 40% — demonstrates both diagnostic rigor and execution discipline Brex needs.
-- Biggest gap: No hands-on experience with lifecycle orchestration platforms (Braze, Iterable) or in-product messaging; EdTech D2C retention dynamics differ materially from B2B SaaS fintech.
-- Missing keywords: lifecycle orchestration platforms, in-product messaging, holdout experimental design, fintech or B2B SaaS, compliance and deliverability governance
-
-### 52 -- Lifecycle Marketing Manager, Retention and Integrated Campaigns @ Brex (New York, New York, United States)
-**Stretch** -- Strong lifecycle fundamentals and cross-functional chops, but no direct email/retention/LTV campaign execution experience; EdTech GTM motion differs materially from fintech B2B2C lifecycle marketing.
-[View posting](https://www.brex.com/careers/8965545002?gh_jid=8965545002)
-
-- Top signal: Diagnosed a day-14 churn cliff at PlanetSpark and deployed a retention intervention lifting 30-day retention 40%; demonstrated ability to identify and act on lifecycle behavioral signals.
-- Biggest gap: No hands-on experience designing, executing, or optimizing multi-channel email/in-product lifecycle campaigns or modeling LTV; all experience is GTM/acquisition/expansion, not retention/engagement.
-- Missing keywords: email marketing / email orchestration, churn prediction / churn modeling, customer lifetime value (LTV), win-back campaigns, in-product messaging / in-app engagement
-
-### 48 -- Sr. Partner Manager, Strategic Partnerships (Senior Care) (CA) @ Pointclickcare (Remote or Mississauga)
-**Stretch** -- Strong GTM and growth chops in EdTech, but zero healthcare/B2B SaaS partnership or vendor management experience; visa sponsorship is a material constraint for a Canadian private company.
-[View posting](https://jobs.lever.co/pointclickcare/6d384d7b-3024-4d2b-b411-fb4aaf87e88f)
-
-- Top signal: Proven ability to redesign GTM positioning for multi-segment markets and drive international pipeline growth; cross-functional leadership at scale (60+ team at BYJU'S).
-- Biggest gap: Zero partnership, vendor ecosystem, or B2B SaaS healthcare experience; role demands subject-matter expertise in senior care and embedded vendor strategy—a gap no amount of GTM generalism closes. Visa sponsorship also a headwind for a privately held Canadian company.
-- Missing keywords: strategic partnerships, vendor management, partnership negotiation, healthcare/health tech, senior living/skilled nursing facilities
-
-### 42 -- Lead Ads Product Marketing Manager, RMNs & CPG @ Pinterest (San Francisco, CA, US; Remote, US)
-**Stretch** -- Strong GTM and growth foundation, but lacks direct Retail Media Networks, CPG, and programmatic advertising domain expertise that is critical for this role.
-[View posting](https://www.pinterestcareers.com/jobs/?gh_jid=8219728)
-
-- Top signal: 8+ years of proven GTM strategy and positioning redesign at scale (BYJU's 150M+ users, PlanetSpark), with quantified funnel optimization (38% CAC lift, 27% conversion improvement) and direct P&L ownership across multiple markets.
-- Biggest gap: Zero demonstrated experience in Retail Media Networks, programmatic advertising, or CPG buyer personas—the core domain expertise required for this Lead PMM role at Pinterest.
-- Missing keywords: Retail Media Networks (RMN), CPG (Consumer Packaged Goods) audience expertise, Programmatic advertising, Commerce Media platforms, Ad tech or adtech solutions
-
-### 42 -- Sr. Partner Manager, Strategic Partnerships (Senior Care) (US) @ Pointclickcare (Remote, USA)
-**Stretch** -- Strong GTM and growth credentials but lacks healthcare domain depth, enterprise partnership experience, and B2B2C vendor ecosystem expertise central to this role.
-[View posting](https://jobs.lever.co/pointclickcare/3854caa1-2817-4a69-82ab-570632279879)
-
-- Top signal: P&L ownership across 5 markets, 38% CAC lift, and cross-functional leadership at scale demonstrate commercial acumen and execution rigor.
-- Biggest gap: Zero healthcare or B2B vendor partnership experience; EdTech D2C motion (direct customer acquisition, pricing optimization) does not translate to managing technology vendors selling into SNF/senior living marketplace.
-- Missing keywords: healthcare technology partnerships, vendor ecosystem management, skilled nursing facilities (SNF) / senior living, platform integration strategy, enterprise B2B partnership negotiation
+- Top signal: Proven P&L ownership across geographies, consistent ability to redesign GTM positioning and funnel mechanics for 20–40% uplift, and cross-functional leadership at scale.
+- Biggest gap: Zero demonstrated experience in partner/channel management, accounting firm relationships, or B2B2B go-to-market—the core responsibility of this role.
+- Missing keywords: Partner relationship management, Channel strategy & enablement, Quarterly Business Reviews (QBRs), Accounting/professional services expertise, Strategic partnership expansion
 
 ## Top 15 all-time
 
