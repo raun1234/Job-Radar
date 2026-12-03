@@ -1,51 +1,91 @@
 # Job Radar
 
-Run: 2026-12-02T11:33:31.730170+00:00
+Run: 2026-12-03T15:36:14.864919+00:00
 
-Companies: 304 checked, 287 connected, 17 failed
-Estimated spend this run: $0.0337
+Companies: 304 checked, 286 connected, 18 failed
+Estimated spend this run: $0.0696
 
-## New this run (5)
+## New this run (10)
 
-### 71 -- Product Marketing Manager, Dropbox Platform @ Dropbox (Remote - US: Select locations)
-**Worth Applying** -- Strong GTM and positioning chops, but lacks infrastructure/developer-platform depth and B2B SaaS sales-led motion experience needed for this technical IC5 role.
-[View posting](https://jobs.dropbox.com/listing/8412492?gh_jid=8412492)
+### 72 -- Senior Business Development Manager @ Dropbox (Remote - US: All locations)
+**Worth Applying** -- Strong BD pedigree and cross-functional chops, but limited exposure to platform partnerships, embedded distribution models, and infrastructure/developer ecosystems.
+[View posting](https://jobs.dropbox.com/listing/8430013?gh_jid=8430013)
 
-- Top signal: P&L ownership across 5 markets + proven ability to redesign GTM positioning for 25% sales lift directly translates to Dropbox's need to establish DBX Platform in emerging infrastructure market.
-- Biggest gap: Zero experience with developer platforms, infrastructure GTM, or B2B SaaS sales motions; EdTech D2C is a material domain shift that MBA coursework alone cannot bridge.
-- Missing keywords: developer relations, infrastructure/cloud platforms, B2B SaaS sales-led motion, API/developer-first GTM, pricing and packaging strategy
+- Top signal: P&L ownership across 5 markets plus international expansion track record demonstrate ability to manage complex, multi-stakeholder commercial motions at scale.
+- Biggest gap: No visible experience with platform integrations, embedded or native product partnerships, or developer/infrastructure ecosystems—core to Tigris BD role.
+- Missing keywords: platform partnerships, embedded distribution, OEM/resale models, developer ecosystem, integration lifecycle management
 
-### 52 -- Customer Marketing Manager, Enterprise Tech @ Anthropic (San Francisco, CA | New York City, NY)
-**Stretch** -- Strong GTM and growth foundation, but lacks direct customer marketing, storytelling, and enterprise co-marketing execution experience.
-[View posting](https://job-boards.greenhouse.io/anthropic/jobs/5497271008)
+### 68 -- Senior Product Marketing Manager, Federal @ Horizon3Ai (Washington, DC)
+**Worth Applying** -- Strong GTM and positioning fundamentals, but lacks direct federal/defense cybersecurity domain depth and government buyer experience.
+[View posting](https://jobs.ashbyhq.com/horizon3ai/67415c2d-2c64-4f28-98f8-e45079558ce1)
 
-- Top signal: P&L ownership, cross-functional leadership, and ability to redesign GTM positioning and messaging at scale show strategic maturity and stakeholder management.
-- Biggest gap: No demonstrated experience owning customer marketing, landing public customer stories, or managing co-marketing campaigns with large enterprise brands.
-- Missing keywords: customer marketing, customer storytelling, case studies, co-marketing partnerships, interviewing and narrative development, enterprise brand/comms/legal approvals, customer testimonials, thought leadership positioning
+- Top signal: Proven ability to redesign GTM positioning and messaging for multi-buyer segments (3 regions, 5 business units); launched sales enablement and competitive intelligence systems at scale.
+- Biggest gap: No federal, defense, or cybersecurity domain experience; EdTech D2C positioning does not transfer directly to mission-critical government security buyer psychology or procurement complexity.
+- Missing keywords: federal government buyer knowledge, CISO/security executive messaging, defense industrial base (DIB), FedRAMP/FISMA/compliance frameworks, government procurement (RFP/contract cycles)
 
-### 51 -- GTM Lead @ Talentpluto ()
-**Stretch** -- Strong GTM foundation but sponsorship requirement and vague posting details create meaningful friction for early-stage hiring.
-[View posting](https://apply.workable.com/j/53C7483ABB)
+### 48 -- VC Partner Manager, Startups (Auth0) @ Okta (San Francisco, CA, United States)
+**Stretch** -- Strong GTM and growth foundation, but lacks direct VC ecosystem experience, partnership operations, and Bay Area startup network depth required for Tier-1 VC partner management.
+[View posting](https://www.okta.com/company/careers/opportunity/8430603?gh_jid=8430603)
 
-- Top signal: 8+ years GTM strategy and P&L ownership at scale (150M+ user platform, 5-city market accountability) with quantified funnel wins (38% CAC lift, 27% conversion gains).
-- Biggest gap: Posting provides no detail on company stage, GTM priorities, or sponsorship appetite; candidate's EdTech-only background creates domain credibility gap for HR tech buyer.
-- Missing keywords: talent acquisition platform specifics, B2B SaaS GTM motion, enterprise sales cycle, HR tech competitive landscape, visa sponsorship confirmation
+- Top signal: 8+ years GTM and growth strategy with P&L ownership, strong cross-functional execution, and CRM/analytics rigor; can learn partner motion quickly.
+- Biggest gap: No VC, accelerator, or startup ecosystem partnership experience; lacks warm network with Y Combinator, Sequoia, or top-tier VC platform teams essential for day-one impact.
+- Missing keywords: VC partnership management, accelerator operations, PitchBook / Harmonic / dealbook platforms, Tier-1 founder network, B2B SaaS platform experience
 
-### 51 -- Product Marketing Manager @ Talentpluto ()
-**Stretch** -- Strong GTM and growth experience, but PMM-specific positioning lacks depth; sponsorship requirement is high-risk for small startup context.
-[View posting](https://apply.workable.com/j/FBC1C8DAF3)
+### 48 -- Demand Generation Manager @ Talentpluto ()
+**Stretch** -- Strong GTM foundation but demand gen expertise unclear; sponsorship requirement is high risk for early-stage startup without explicit commitment.
+[View posting](https://apply.workable.com/j/86EEAE60B4)
 
-- Top signal: P&L ownership across 5 markets and 38% customer acquisition lift demonstrates commercial acumen and GTM execution at scale.
-- Biggest gap: Visa sponsorship requirement is high-friction for small startup; profile is BD/Growth-primary, not PMM-primary, and lacks HR-tech or B2B SaaS context.
-- Missing keywords: product launch campaign ownership, sales collateral & messaging deck creation, HR-tech or B2B SaaS domain knowledge, buyer persona development, competitive win/loss analysis
+- Top signal: Owned end-to-end D2C funnel with 60+ cross-functional team and rebuilt sales onboarding for 200+ monthly hires—demonstrates campaign design and execution scale.
+- Biggest gap: No explicit demand generation or marketing automation experience; EdTech D2C background may not translate to B2B enterprise pipeline motion that early-stage SaaS demands.
+- Missing keywords: demand generation, marketing automation platform, lead nurturing, MQL/SQL processes, campaign orchestration, B2B SaaS
 
-### 48 -- Senior Partner Manager @ Gusto (Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid)
-**Stretch** -- Strong GTM and growth credentials, but Partner Manager role requires deep accounting/channel expertise and relationship management focus that candidate lacks.
-[View posting](https://job-boards.greenhouse.io/gusto/jobs/8396208)
+### 48 -- Agency Partner Manager @ Reddit (New York City, NY)
+**Stretch** -- Strong GTM and growth pedigree, but lacks direct agency partnership, media buying, or holding company exposure that Reddit's role explicitly requires.
+[View posting](https://job-boards.greenhouse.io/reddit/jobs/8404171)
 
-- Top signal: Proven P&L ownership across geographies, consistent ability to redesign GTM positioning and funnel mechanics for 20–40% uplift, and cross-functional leadership at scale.
-- Biggest gap: Zero demonstrated experience in partner/channel management, accounting firm relationships, or B2B2B go-to-market—the core responsibility of this role.
-- Missing keywords: Partner relationship management, Channel strategy & enablement, Quarterly Business Reviews (QBRs), Accounting/professional services expertise, Strategic partnership expansion
+- Top signal: P&L ownership across 5 markets, cross-functional leadership at scale, and proven ability to build operational systems and dashboards that drive stakeholder alignment—directly transferable to managing Holding Company relationships and tracking endeavor goals.
+- Biggest gap: Zero demonstrated experience in agency partnerships, media buying, or advertising; role requires familiarity with holding company structures and agency dynamics—core domain knowledge not evident in EdTech SaaS background.
+- Missing keywords: agency partnerships, media buying, holding companies, agency landscape, advertising ecosystem, account management
+
+### 48 -- Sr. Product Marketing Manager - AI Detection and Response @ Abnormalsecurity (Remote - USA) (deprioritized company)
+**Stretch** -- Strong GTM and growth execution, but zero security domain depth and no technical practitioner background required for this specialized cybersecurity PMM role.
+[View posting](https://abnormal.ai/careers/jobs/8221645003?gh_jid=8221645003)
+
+- Top signal: P&L ownership across 5 markets and proven ability to reposition and launch products into new buyer segments; GEO research signals AI/emerging tech affinity.
+- Biggest gap: Fundamental lack of security operations domain knowledge—this role requires hands-on SIEM/SOAR/detection familiarity to validate use cases and brief analysts; EdTech GTM motion does not transfer to cybersecurity practitioner selling.
+- Missing keywords: SIEM / SOAR hands-on familiarity, Detection engineering or incident response, Cybersecurity domain expertise, Security practitioner technical content samples, AI SOC or XDR product launch experience
+
+### 48 -- Regional Business Development Manager @ The-Global-Talent-Co (United States)
+**Stretch** -- Strong GTM and growth credentials, but lacks direct sales/BD experience and financial services domain expertise required for real estate investor targeting.
+[View posting](https://jobs.ashbyhq.com/the-global-talent-co/8b35dd5d-c812-4101-9e24-3dfc15040cf6)
+
+- Top signal: Strong GTM strategy, P&L accountability, and cross-functional leadership at scale demonstrate commercial maturity and pipeline discipline.
+- Biggest gap: Role targets early-career (1–4 yrs) hungry sales rep; candidate is an overqualified Senior Manager from EdTech without direct investor/CPA/financial services sales experience—visa sponsorship unlikely at this level.
+- Missing keywords: sales quota ownership, real estate investor relationships, prospecting and cold outreach, financial services or tax domain, relationship-based closing
+
+### 48 -- Channel Partnerships Lead @ Sproutsocial (Remote US)
+**Stretch** -- Strong GTM and sales ops foundation, but lacks direct reseller/channel program launch experience that is core to this role.
+[View posting](https://sproutsocial.com/careers/open-positions/8437980/?gh_jid=8437980)
+
+- Top signal: P&L ownership across 5 markets and proven ability to design and launch new GTM motions (D2C funnel redesign, international pipeline build, sales enablement systems at scale).
+- Biggest gap: Zero demonstrated experience launching or managing a reseller/indirect channel program; all GTM work has been direct sales, B2C, or D2C funnel focused.
+- Missing keywords: reseller program management, channel sales, PRM platform, wholesale discounting, partner recruitment and vetting, deal registration and attribution, SaaS channel economics, VARs, MSPs, system integrators
+
+### 42 -- Organic Growth Manager @ Talentpluto ()
+**Stretch** -- Strong GTM background but organic growth role appears narrower; sponsorship need and startup stage create additional risk.
+[View posting](https://apply.workable.com/j/FF8D8C5117)
+
+- Top signal: Proven ability to redesign multi-channel GTM sequences and lift acquisition metrics 38% at scale in live EdTech.
+- Biggest gap: No demonstrated organic growth (non-paid, non-BD) expertise; sponsored visa at early-stage company is high hiring friction.
+- Missing keywords: organic growth execution, SEO/content marketing, community building, product-led growth, unpaid channel strategy
+
+### 42 -- Senior Venture Capital & Private Equity Partnerships Manager @ Dropbox (Remote - US: San Francisco, CA)
+**Stretch** -- Strong GTM and growth foundation, but zero VC/PE partnership experience and no demonstrable investor-ecosystem relationships required for this role.
+[View posting](https://jobs.dropbox.com/listing/8430006?gh_jid=8430006)
+
+- Top signal: P&L ownership across 5 markets and proven ability to build repeatable GTM campaigns and cross-functional pipelines demonstrates seniority and execution capability.
+- Biggest gap: No prior experience building or managing VC/PE investor relationships, structuring partnership programs with funds, or driving adoption across portfolio companies—core to this role's DNA.
+- Missing keywords: venture capital partnerships, private equity relationships, portfolio company activation, investor ecosystem, startup accelerators
 
 ## Top 15 all-time
 
