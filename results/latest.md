@@ -1,43 +1,19 @@
 # Job Radar
 
-Run: 2026-12-04T21:21:47.746658+00:00
+Run: 2026-12-05T21:07:48.503590+00:00
 
-Companies: 304 checked, 286 connected, 18 failed
-Estimated spend this run: $0.0277
+Companies: 304 checked, 285 connected, 19 failed
+Estimated spend this run: $0.0073
 
-## New this run (4)
+## New this run (1)
 
-### 68 -- Product Partner Manager, Emerging & Enterprise @ Figma (San Francisco, CA • New York, NY • United States)
-**Worth Applying** -- Strong BD and cross-functional leadership fit, but lacks direct 5+ years in named partnership/ecosystem roles and enterprise platform depth outside EdTech.
-[View posting](https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004)
+### 68 -- Product Marketing Manager, Integrations and Partners for Claude Apps @ Anthropic (San Francisco, CA | New York City, NY)
+**Worth Applying** -- Strong GTM and growth foundation with proven cross-functional leadership, but lacks direct partner ecosystem and integration-specific PMM experience that this role emphasizes.
+[View posting](https://job-boards.greenhouse.io/anthropic/jobs/5502425008)
 
-- Top signal: 6+ years of end-to-end deal leadership, P&L ownership, and sophisticated cross-functional stakeholder alignment across Product, Sales, Ops—exactly the complexity Figma's role demands.
-- Biggest gap: No explicit track record in formal partnership strategy, ecosystem development, or enterprise platform integrations; ED Tech GTM does not map directly to Figma's creative/developer partner ecosystem.
-- Missing keywords: partnership strategy / ecosystem management, enterprise platform integrations, API / MCP / extensibility, strategic partner management (5+ years named), B2B2C or platform monetization
-
-### 68 -- Senior Product Marketing Manager, MSP/MSSP @ Horizon3Ai (US, Remote)
-**Worth Applying** -- Strong GTM and growth foundation with proven P&L ownership, but cybersecurity domain is new and MSSP/MSP channel expertise is absent.
-[View posting](https://jobs.ashbyhq.com/horizon3ai/c7422552-6b73-44f9-8239-ef676d5bb11a)
-
-- Top signal: P&L ownership across 5 markets + proven ability to redesign GTM positioning for 25–40% performance gains shows readiness for strategic product marketing at senior level.
-- Biggest gap: Zero cybersecurity domain depth, no MSSP/MSP or partner channel experience, and visa sponsorship friction at a startup without explicit commitment to sponsoring H1B.
-- Missing keywords: MSSP/MSP channel strategy, Managed services business model, Cybersecurity buyer personas, Partner enablement systems, Security operations workflows
-
-### 52 -- Retention Growth Manager @ Zscaler (Remote - USA) (deprioritized company)
-**Stretch** -- Strong GTM and growth foundation, but lacks direct renewals/retention operations experience and SaaS revenue recognition depth required for this role.
-[View posting](https://job-boards.greenhouse.io/zscaler/jobs/5302889007)
-
-- Top signal: Proven P&L ownership across 5 markets with 25% sales growth redesign and 42% sales enablement productivity lift demonstrates commercial accountability and cross-functional orchestration.
-- Biggest gap: No demonstrated experience leading renewal forecasts, managing churn at scale, or working in Deal Desk/CPQ environments—core daily work of this role.
-- Missing keywords: Renewals operations, Deal desk, CPQ tools, Revenue recognition (SaaS), Churn risk modeling
-
-### 42 -- Growth Lead @ Talentpluto ()
-**Stretch** -- Strong GTM operator but posting lacks details on role scope, company stage, and visa sponsorship willingness.
-[View posting](https://apply.workable.com/j/F413881B68)
-
-- Top signal: 8+ years of measurable GTM and growth outcomes (38% CAC improvement, $5M revenue generation) with P&L ownership at scale.
-- Biggest gap: Post provides no context on domain, company stage, visa sponsorship, or role scope; candidate's HR tech domain inexperience and visa requirement risk are unaddressed.
-- Missing keywords: company stage/funding details, specific growth lever emphasis (product-led vs sales-led vs viral), visa sponsorship capability, HR tech or SaaS domain requirement, team size or reporting structure
+- Top signal: Generative Engine Optimization research directly applicable to Claude positioning; proven ability to redesign GTM positioning and drive 25%+ uplift; cross-functional leadership at scale (60+ team at BYJU'S).
+- Biggest gap: Zero demonstrated experience with partner ecosystems, co-marketing approvals, or integration launches—the core pillars of this role—despite strong adjacent GTM and program management skills.
+- Missing keywords: partner product marketing, ecosystem launches, co-marketing campaigns, integration lifecycle, enterprise partnership workflows
 
 ## Top 15 all-time
 
