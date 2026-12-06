@@ -1,19 +1,19 @@
 # Job Radar
 
-Run: 2026-12-05T21:07:48.503590+00:00
+Run: 2026-12-06T21:04:23.353124+00:00
 
 Companies: 304 checked, 285 connected, 19 failed
-Estimated spend this run: $0.0073
+Estimated spend this run: $0.0072
 
 ## New this run (1)
 
-### 68 -- Product Marketing Manager, Integrations and Partners for Claude Apps @ Anthropic (San Francisco, CA | New York City, NY)
-**Worth Applying** -- Strong GTM and growth foundation with proven cross-functional leadership, but lacks direct partner ecosystem and integration-specific PMM experience that this role emphasizes.
-[View posting](https://job-boards.greenhouse.io/anthropic/jobs/5502425008)
+### 68 -- Business Development Manager - Lead Generation @ Gen-Digital (GBR - Remote)
+**Worth Applying** -- Strong BD fundamentals and B2B2C experience, but lacks enterprise partnership/channel sales depth and UK market knowledge required for this EMEA strategic partnerships role.
+[View posting](https://jobs.ashbyhq.com/gen-digital/078d6fd2-01cb-4a21-a0c3-d4e15742f85c)
 
-- Top signal: Generative Engine Optimization research directly applicable to Claude positioning; proven ability to redesign GTM positioning and drive 25%+ uplift; cross-functional leadership at scale (60+ team at BYJU'S).
-- Biggest gap: Zero demonstrated experience with partner ecosystems, co-marketing approvals, or integration launches—the core pillars of this role—despite strong adjacent GTM and program management skills.
-- Missing keywords: partner product marketing, ecosystem launches, co-marketing campaigns, integration lifecycle, enterprise partnership workflows
+- Top signal: Proven ability to redesign GTM positioning and funnel mechanics, map stakeholders, and qualify opportunities against business criteria—directly transferable to discovery and sales planning in this role.
+- Biggest gap: No prior B2B2C, channel, or strategic partnership revenue experience; EdTech D2C is a different commercial motion from enterprise telecom/bank/ISP partnerships, and UK visa sponsorship adds execution complexity for a UK-based hire.
+- Missing keywords: channel partnerships, enterprise account management, partner selection criteria, distribution networks, incumbent replacement strategy
 
 ## Top 15 all-time
 
