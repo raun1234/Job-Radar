@@ -1,59 +1,83 @@
 # Job Radar
 
-Run: 2026-12-08T02:46:49.630099+00:00
+Run: 2026-12-08T23:55:06.209650+00:00
 
-Companies: 304 checked, 286 connected, 18 failed
-Estimated spend this run: $0.0422
+Companies: 304 checked, 274 connected, 30 failed
+Estimated spend this run: $0.0650
 
-## New this run (6)
+## New this run (9)
 
-### 76 -- Senior Product Marketing Manager, AI - Composer @ Klaviyo (Boston, MA)
-**Strong Fit** -- Deep GTM and product marketing expertise with direct AI platform research; EdTech domain shift and lack of B2B SaaS PMM title offset by P&L ownership, positioning track record, and unique GEO differentiation.
-[View posting](https://www.klaviyo.com/careers/jobs/8225566003?gh_jid=8225566003)
+### 71 -- Growth Marketing Lead @ Mongodb (United States) (deprioritized company)
+**Worth Applying** -- Strong lifecycle and D2C funnel expertise, but lacks direct product-led growth and developer marketing depth that MongoDB heavily emphasizes.
+[View posting](https://www.mongodb.com/careers/job/?gh_jid=8462953)
 
-- Top signal: Direct research on generative engine optimization across 7 AI platforms + proven ability to redesign GTM positioning for measurable growth (25% sales lift in 6 months) with cross-functional leadership at scale.
-- Biggest gap: No prior B2B SaaS or martech PMM title; EdTech domain is adjacent but not identical to email marketing platform, and lacks demonstrated launch velocity in fast-shipping SaaS environments.
-- Missing keywords: B2B SaaS product marketing, workflow automation software, content/creative software marketing, agentic AI systems, packaging and pricing strategy
+- Top signal: Owned end-to-end D2C funnel with 60+ cross-functional team, delivering 45% conversion rate and 40% retention lift—exactly the lifecycle campaign ownership MongoDB needs.
+- Biggest gap: No demonstrated experience marketing to developers or technical audiences; all growth examples are EdTech D2C, not B2B SaaS—a material domain shift requiring proof.
+- Missing keywords: product-led growth (PLG), developer marketing, in-product messaging personalization, agent-led growth, B2B SaaS lifecycle campaigns
 
-### 76 -- Demand Generation Manager - Product Campaigns & ABM  @ Gomotive (United States - Remote)
-**Strong Fit** -- Deep ABM and D2C funnel expertise directly maps to role; EdTech domain shift and lack of enterprise B2B SaaS multi-product campaigns are moderate gaps.
-[View posting](https://job-boards.greenhouse.io/gomotive/jobs/8758185002)
+### 71 -- Lead GTM Strategy & Analytics Partner @ Reddit (New York City, NY)
+**Worth Applying** -- Strong GTM and analytics foundation with P&L ownership, but lacks direct sales ops, revenue reporting, and enterprise SaaS depth that Reddit's strategic planning role demands.
+[View posting](https://job-boards.greenhouse.io/reddit/jobs/8414916)
 
-- Top signal: Owned end-to-end D2C funnel, ran ABM campaigns with CRM segmentation, and rebuilt sales enablement systems—all core to this role's campaign orchestration and account sequencing.
-- Biggest gap: No proven B2B SaaS multi-product adoption motion or enterprise cross-sell campaign track record; EdTech D2C and B2C positioning does not transfer directly to B2B fleet ops expansions.
-- Missing keywords: product launch campaigns, intent data platforms (6sense), multi-product cross-sell narrative, enterprise account expansion, webinar program management
+- Top signal: P&L ownership across 5 markets with 25% sales growth and deep funnel diagnostics directly align with business performance and segmentation accountability.
+- Biggest gap: No explicit revenue reporting, sales ops, or enterprise capacity/headcount planning—Reddit's role emphasizes weekly exec reviews and three-year operating models, neither evident in profile.
+- Missing keywords: Revenue operations, Executive revenue reporting, Headcount planning, Scenario modeling, Sales capacity planning
 
-### 76 -- Senior Product Marketing Manager - Education @ Qualtrics (United States (Remote))
-**Strong Fit** -- Deep EdTech GTM expertise and P&L ownership align closely; lacks enterprise B2B SaaS platform sales cycle depth and named technical platform fluency.
-[View posting](https://www.qualtrics.com/careers/us/en/job/8460721?gh_jid=8460721)
+### 71 -- Technical Senior Product Marketing Manager, XM Data & AI Platform @ Qualtrics (United States (Remote))
+**Worth Applying** -- Strong GTM and growth chops with messaging/positioning depth, but lacks hands-on technical product depth and enterprise solutions engineering context Qualtrics XM Data & AI role demands.
+[View posting](https://www.qualtrics.com/careers/us/en/job/8460628?gh_jid=8460628)
 
-- Top signal: 8-year EdTech domain mastery with direct K-12 and institutional buyer experience, proven P&L ownership and cross-functional leadership at scale.
-- Biggest gap: No explicit enterprise XM platform experience or evidence of managing complex, multi-stakeholder sales cycles typical of Qualtrics' institutional buyer motion.
-- Missing keywords: enterprise SaaS platform sales motion, buyer persona development at scale, product packaging and pricing strategy, analyst relations and category creation, sales plays and customer value narratives
+- Top signal: Proven ability to redesign messaging and positioning across competitive landscape; GEO research on AI visibility shows intellectual rigor with emerging tech.
+- Biggest gap: No hands-on experience building technical demos, explaining architecture, or selling to IT/architect buyers; EdTech D2C motion is fundamentally different from XM platform enterprise evaluation.
+- Missing keywords: solutions engineering, technical demonstrations, enterprise architecture, IT buyer/persona, product technical depth
 
-### 71 -- Growth Marketing Manager - Figma Weave (New York, United States)  @ Figma (New York, NY)
-**Worth Applying** -- Strong growth fundamentals and funnel optimization chops, but limited self-serve SaaS paid-conversion proof and no direct creative-tool or design-vertical experience.
-[View posting](https://boards.greenhouse.io/figma/jobs/6278330004?gh_jid=6278330004)
+### 68 -- Growth Marketing Manager, Lifecycle @ Stripe (Remote, US)
+**Worth Applying** -- Strong lifecycle and funnel optimization chops, but lacks direct email/in-product campaign and B2B marketing depth that Stripe prioritizes.
+[View posting](https://stripe.com/jobs/search?gh_jid=8257502)
 
-- Top signal: Owned end-to-end D2C funnel with cross-functional leadership, demonstrated budget-driven optimization (38% CAC lift, 27% conversion gain, 40% retention improvement) and built CRM-based systems that scale.
-- Biggest gap: No explicit self-serve SaaS paid-conversion or CAC payback case study; EdTech revenue model differs from freemium-to-paid SaaS; zero practitioner credibility or exposure to design/creative verticals or AI tooling fluency claimed.
-- Missing keywords: paid search / SEM, CRO / conversion rate optimization, attribution modeling, self-serve product growth, creative tools / design platform familiarity
+- Top signal: Owned end-to-end D2C funnel for 60+ team, rebuilt lead scoring, and deployed retention interventions with 40% uplift—demonstrates lifecycle rigor and data-driven optimization.
+- Biggest gap: B2C EdTech GTM track record does not transfer directly to B2B SaaS lifecycle campaigns; email and in-product notification expertise not documented.
+- Missing keywords: B2B marketing experience (3+ years), Email marketing campaigns at scale, In-product notifications / direct mail, AI/ML-driven personalization techniques, Marketo, Salesloft, fintech
 
-### 71 -- Senior Product Marketing Manager - Hospitality @ Qualtrics (United States (Remote))
-**Worth Applying** -- Strong GTM and growth execution but lacks direct hospitality domain expertise and enterprise B2B2C platform marketing experience that Qualtrics XM stack requires.
-[View posting](https://www.qualtrics.com/careers/us/en/job/8444120?gh_jid=8444120)
+### 68 -- Product Marketing Manager, Expressive Design @ Figma (San Francisco, CA • New York, NY • United States)
+**Worth Applying** -- Strong PMM fundamentals and cross-functional leadership, but EdTech-only domain depth and no demonstrated creative tools or designer-community marketing experience create a genuine gap.
+[View posting](https://boards.greenhouse.io/figma/jobs/6281209004?gh_jid=6281209004)
 
-- Top signal: Proven ability to redesign GTM positioning and drive measurable funnel lift (38% CAC improvement, 25% sales growth) in competitive markets; hands-on research on positioning frameworks and buyer segmentation.
-- Biggest gap: No demonstrated experience marketing enterprise platforms to multiple buyer personas (guests, ops, HR, loyalty leaders) or packaging complex B2B2C software solutions; hospitality domain knowledge absent.
-- Missing keywords: enterprise platform positioning, hospitality industry expertise, multi-stakeholder buyer mapping, product packaging strategy, vertical go-to-market
+- Top signal: P&L ownership across 5 markets + independent GTM strategy leadership at scale demonstrate commercial maturity and cross-functional influence Figma needs.
+- Biggest gap: Zero creative tools, design software, or designer-community marketing experience; EdTech domain depth does not transfer directly to Figma's creator-first positioning and workflows.
+- Missing keywords: creative software marketing, design tool positioning, designer community building, motion or prototyping product, product-led adoption for creators
 
-### 68 -- Go-to-Market Manager @ Getresponse ()
-**Worth Applying** -- Strong GTM and growth background, but company size and sponsorship openness unknown; EdTech expertise requires translation to martech/SaaS platform.
-[View posting](https://apply.workable.com/j/C49A763C04)
+### 68 -- Senior Product Marketing Manager, Health Plans @ Qualtrics (United States (Remote))
+**Worth Applying** -- Strong GTM and positioning track record, but no healthcare domain depth and EdTech SaaS differs materially from enterprise health plan B2B.
+[View posting](https://www.qualtrics.com/careers/us/en/job/8460704?gh_jid=8460704)
 
-- Top signal: Owned end-to-end D2C funnel for 200+ reps and 60+ cross-functional team; rebuilt sales enablement for 42% productivity lift—directly applicable to platform GTM execution.
-- Biggest gap: Zero martech/marketing automation platform or B2B SaaS GTM experience; EdTech D2C motion does not map cleanly to GetResponse's self-service platform go-to-market model.
-- Missing keywords: marketing automation platform, B2B SaaS GTM, email marketing tools, customer lifecycle platform, SMB/mid-market sales motion
+- Top signal: Owned full D2C funnel P&L across 5 markets with 25-38% acquisition growth; directly translates to full-funnel GTM accountability Qualtrics seeks.
+- Biggest gap: Zero healthcare or health plan verticalization; EdTech D2C is a different buyer class, decision cycle, and regulatory surface than enterprise payer B2B.
+- Missing keywords: healthcare domain knowledge, health plan buyer personas, member experience platform, payer vertical expertise, healthcare compliance/regulatory
+
+### 42 -- Senior Partner Manager - Channels (PubSec Distribution) @ Datadog (District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote)
+**Stretch** -- Strong GTM and growth pedigree, but zero Public Sector, distribution, or channel partner management experience—a fundamental mismatch for this Federal/SLED-focused PSM role.
+[View posting](https://careers.datadoghq.com/detail/8443291/?gh_jid=8443291)
+
+- Top signal: P&L ownership, funnel analytics rigor, and cross-functional deal ops align with the operational discipline this role demands.
+- Biggest gap: Zero channel partner, Public Sector, or government distribution experience—this is a specialist domain requiring domain-specific knowledge on day one.
+- Missing keywords: Public Sector / Federal / SLED, Carahsoft, Vertosoft, distribution partner management, GSA Schedule, SEWP, NASPO ValuePoint, Government procurement, contract vehicles, Reseller channel, distributor enablement
+
+### 42 -- Senior Partner Manager - Channels (PubSec Resellers) @ Datadog (District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote)
+**Stretch** -- Strong GTM and partner business acumen, but zero Federal reseller, PubSec procurement, or GSA/SEWP experience—the core requirement.
+[View posting](https://careers.datadoghq.com/detail/8438308/?gh_jid=8438308)
+
+- Top signal: Proven ability to own P&L, design GTM positioning, and scale cross-functional execution at scale (BYJU'S, PlanetSpark); transferred GTM discipline could accelerate partner pipeline once domain gap closes.
+- Biggest gap: No prior experience in Federal reseller networks, government contract vehicles (GSA/SEWP), or PubSec buying cycles—the foundational expertise this role demands on day one.
+- Missing keywords: Federal resellers, GSA Schedule, SEWP, Carahsoft, Public Sector procurement, VAR channel management
+
+### 42 -- Strategic Channel Manager, Southeast | Remote | US @ Grafanalabs (United States (Remote))
+**Stretch** -- Strong GTM and growth credentials, but channel partner sales and SaaS infrastructure are outside core domain; EdTech B2C experience doesn't directly transfer to partner-driven B2B channel model.
+[View posting](https://job-boards.greenhouse.io/grafanalabs/jobs/6284180004)
+
+- Top signal: P&L accountability across 5 city markets and consistent revenue growth at BYJU's scale (150M+ users) demonstrates ability to manage complex, multi-stakeholder GTM execution.
+- Biggest gap: No demonstrable channel partner sales, Systems Integrator relationship management, or SaaS infrastructure/open-source domain experience; career is 100% EdTech B2C/D2C, not B2B partner-driven.
+- Missing keywords: channel sales, partner enablement, systems integrators, co-sell motions, open source (direct), monitoring/observability
 
 ## Top 15 all-time
 
