@@ -1,19 +1,59 @@
 # Job Radar
 
-Run: 2026-12-06T21:04:23.353124+00:00
+Run: 2026-12-08T02:46:49.630099+00:00
 
-Companies: 304 checked, 285 connected, 19 failed
-Estimated spend this run: $0.0072
+Companies: 304 checked, 286 connected, 18 failed
+Estimated spend this run: $0.0422
 
-## New this run (1)
+## New this run (6)
 
-### 68 -- Business Development Manager - Lead Generation @ Gen-Digital (GBR - Remote)
-**Worth Applying** -- Strong BD fundamentals and B2B2C experience, but lacks enterprise partnership/channel sales depth and UK market knowledge required for this EMEA strategic partnerships role.
-[View posting](https://jobs.ashbyhq.com/gen-digital/078d6fd2-01cb-4a21-a0c3-d4e15742f85c)
+### 76 -- Senior Product Marketing Manager, AI - Composer @ Klaviyo (Boston, MA)
+**Strong Fit** -- Deep GTM and product marketing expertise with direct AI platform research; EdTech domain shift and lack of B2B SaaS PMM title offset by P&L ownership, positioning track record, and unique GEO differentiation.
+[View posting](https://www.klaviyo.com/careers/jobs/8225566003?gh_jid=8225566003)
 
-- Top signal: Proven ability to redesign GTM positioning and funnel mechanics, map stakeholders, and qualify opportunities against business criteria—directly transferable to discovery and sales planning in this role.
-- Biggest gap: No prior B2B2C, channel, or strategic partnership revenue experience; EdTech D2C is a different commercial motion from enterprise telecom/bank/ISP partnerships, and UK visa sponsorship adds execution complexity for a UK-based hire.
-- Missing keywords: channel partnerships, enterprise account management, partner selection criteria, distribution networks, incumbent replacement strategy
+- Top signal: Direct research on generative engine optimization across 7 AI platforms + proven ability to redesign GTM positioning for measurable growth (25% sales lift in 6 months) with cross-functional leadership at scale.
+- Biggest gap: No prior B2B SaaS or martech PMM title; EdTech domain is adjacent but not identical to email marketing platform, and lacks demonstrated launch velocity in fast-shipping SaaS environments.
+- Missing keywords: B2B SaaS product marketing, workflow automation software, content/creative software marketing, agentic AI systems, packaging and pricing strategy
+
+### 76 -- Demand Generation Manager - Product Campaigns & ABM  @ Gomotive (United States - Remote)
+**Strong Fit** -- Deep ABM and D2C funnel expertise directly maps to role; EdTech domain shift and lack of enterprise B2B SaaS multi-product campaigns are moderate gaps.
+[View posting](https://job-boards.greenhouse.io/gomotive/jobs/8758185002)
+
+- Top signal: Owned end-to-end D2C funnel, ran ABM campaigns with CRM segmentation, and rebuilt sales enablement systems—all core to this role's campaign orchestration and account sequencing.
+- Biggest gap: No proven B2B SaaS multi-product adoption motion or enterprise cross-sell campaign track record; EdTech D2C and B2C positioning does not transfer directly to B2B fleet ops expansions.
+- Missing keywords: product launch campaigns, intent data platforms (6sense), multi-product cross-sell narrative, enterprise account expansion, webinar program management
+
+### 76 -- Senior Product Marketing Manager - Education @ Qualtrics (United States (Remote))
+**Strong Fit** -- Deep EdTech GTM expertise and P&L ownership align closely; lacks enterprise B2B SaaS platform sales cycle depth and named technical platform fluency.
+[View posting](https://www.qualtrics.com/careers/us/en/job/8460721?gh_jid=8460721)
+
+- Top signal: 8-year EdTech domain mastery with direct K-12 and institutional buyer experience, proven P&L ownership and cross-functional leadership at scale.
+- Biggest gap: No explicit enterprise XM platform experience or evidence of managing complex, multi-stakeholder sales cycles typical of Qualtrics' institutional buyer motion.
+- Missing keywords: enterprise SaaS platform sales motion, buyer persona development at scale, product packaging and pricing strategy, analyst relations and category creation, sales plays and customer value narratives
+
+### 71 -- Growth Marketing Manager - Figma Weave (New York, United States)  @ Figma (New York, NY)
+**Worth Applying** -- Strong growth fundamentals and funnel optimization chops, but limited self-serve SaaS paid-conversion proof and no direct creative-tool or design-vertical experience.
+[View posting](https://boards.greenhouse.io/figma/jobs/6278330004?gh_jid=6278330004)
+
+- Top signal: Owned end-to-end D2C funnel with cross-functional leadership, demonstrated budget-driven optimization (38% CAC lift, 27% conversion gain, 40% retention improvement) and built CRM-based systems that scale.
+- Biggest gap: No explicit self-serve SaaS paid-conversion or CAC payback case study; EdTech revenue model differs from freemium-to-paid SaaS; zero practitioner credibility or exposure to design/creative verticals or AI tooling fluency claimed.
+- Missing keywords: paid search / SEM, CRO / conversion rate optimization, attribution modeling, self-serve product growth, creative tools / design platform familiarity
+
+### 71 -- Senior Product Marketing Manager - Hospitality @ Qualtrics (United States (Remote))
+**Worth Applying** -- Strong GTM and growth execution but lacks direct hospitality domain expertise and enterprise B2B2C platform marketing experience that Qualtrics XM stack requires.
+[View posting](https://www.qualtrics.com/careers/us/en/job/8444120?gh_jid=8444120)
+
+- Top signal: Proven ability to redesign GTM positioning and drive measurable funnel lift (38% CAC improvement, 25% sales growth) in competitive markets; hands-on research on positioning frameworks and buyer segmentation.
+- Biggest gap: No demonstrated experience marketing enterprise platforms to multiple buyer personas (guests, ops, HR, loyalty leaders) or packaging complex B2B2C software solutions; hospitality domain knowledge absent.
+- Missing keywords: enterprise platform positioning, hospitality industry expertise, multi-stakeholder buyer mapping, product packaging strategy, vertical go-to-market
+
+### 68 -- Go-to-Market Manager @ Getresponse ()
+**Worth Applying** -- Strong GTM and growth background, but company size and sponsorship openness unknown; EdTech expertise requires translation to martech/SaaS platform.
+[View posting](https://apply.workable.com/j/C49A763C04)
+
+- Top signal: Owned end-to-end D2C funnel for 200+ reps and 60+ cross-functional team; rebuilt sales enablement for 42% productivity lift—directly applicable to platform GTM execution.
+- Biggest gap: Zero martech/marketing automation platform or B2B SaaS GTM experience; EdTech D2C motion does not map cleanly to GetResponse's self-service platform go-to-market model.
+- Missing keywords: marketing automation platform, B2B SaaS GTM, email marketing tools, customer lifecycle platform, SMB/mid-market sales motion
 
 ## Top 15 all-time
 
