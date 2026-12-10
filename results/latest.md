@@ -1,83 +1,27 @@
 # Job Radar
 
-Run: 2026-12-08T23:55:06.209650+00:00
+Run: 2026-12-10T03:55:14.649548+00:00
 
-Companies: 304 checked, 274 connected, 30 failed
-Estimated spend this run: $0.0650
+Companies: 304 checked, 285 connected, 19 failed
+Estimated spend this run: $0.0145
 
-## New this run (9)
+## New this run (2)
 
-### 71 -- Growth Marketing Lead @ Mongodb (United States) (deprioritized company)
-**Worth Applying** -- Strong lifecycle and D2C funnel expertise, but lacks direct product-led growth and developer marketing depth that MongoDB heavily emphasizes.
-[View posting](https://www.mongodb.com/careers/job/?gh_jid=8462953)
+### 68 -- Sales Enablement Manager @ Coinbase (Remote - USA)
+**Worth Applying** -- Strong GTM and cross-functional leadership but lacks direct sales enablement and institutional sales experience; EdTech D2C is adjacent but not institutional enterprise.
+[View posting](https://www.coinbase.com/careers/positions/8470451?gh_jid=8470451)
 
-- Top signal: Owned end-to-end D2C funnel with 60+ cross-functional team, delivering 45% conversion rate and 40% retention lift—exactly the lifecycle campaign ownership MongoDB needs.
-- Biggest gap: No demonstrated experience marketing to developers or technical audiences; all growth examples are EdTech D2C, not B2B SaaS—a material domain shift requiring proof.
-- Missing keywords: product-led growth (PLG), developer marketing, in-product messaging personalization, agent-led growth, B2B SaaS lifecycle campaigns
+- Top signal: Rebuilt sales onboarding and enablement systems at PlanetSpark yielding 42% productivity uplift; scaled onboarding for 200+ reps to 45% conversion, demonstrating repeatable enablement program design.
+- Biggest gap: No explicit institutional sales enablement, complex deal support, or relationship-driven sales cycle experience; EdTech D2C is consumer-velocity, not enterprise relationship-based selling.
+- Missing keywords: Sales enablement strategy & roadmap, Institutional or enterprise sales support, Sales content platform management, Battlecards and objection-handling resources, Launch readiness and field communications cadence
 
-### 71 -- Lead GTM Strategy & Analytics Partner @ Reddit (New York City, NY)
-**Worth Applying** -- Strong GTM and analytics foundation with P&L ownership, but lacks direct sales ops, revenue reporting, and enterprise SaaS depth that Reddit's strategic planning role demands.
-[View posting](https://job-boards.greenhouse.io/reddit/jobs/8414916)
+### 68 -- Senior Manager, Integrated Growth Marketing: GTM Lead @ Instacart (United States - Remote)
+**Worth Applying** -- Strong growth fundamentals and D2C funnel ownership, but lacks hands-on paid media/CRM channel depth and consumer tech scale that Instacart prioritizes.
+[View posting](https://instacart.careers/job/?gh_jid=8465676)
 
-- Top signal: P&L ownership across 5 markets with 25% sales growth and deep funnel diagnostics directly align with business performance and segmentation accountability.
-- Biggest gap: No explicit revenue reporting, sales ops, or enterprise capacity/headcount planning—Reddit's role emphasizes weekly exec reviews and three-year operating models, neither evident in profile.
-- Missing keywords: Revenue operations, Executive revenue reporting, Headcount planning, Scenario modeling, Sales capacity planning
-
-### 71 -- Technical Senior Product Marketing Manager, XM Data & AI Platform @ Qualtrics (United States (Remote))
-**Worth Applying** -- Strong GTM and growth chops with messaging/positioning depth, but lacks hands-on technical product depth and enterprise solutions engineering context Qualtrics XM Data & AI role demands.
-[View posting](https://www.qualtrics.com/careers/us/en/job/8460628?gh_jid=8460628)
-
-- Top signal: Proven ability to redesign messaging and positioning across competitive landscape; GEO research on AI visibility shows intellectual rigor with emerging tech.
-- Biggest gap: No hands-on experience building technical demos, explaining architecture, or selling to IT/architect buyers; EdTech D2C motion is fundamentally different from XM platform enterprise evaluation.
-- Missing keywords: solutions engineering, technical demonstrations, enterprise architecture, IT buyer/persona, product technical depth
-
-### 68 -- Growth Marketing Manager, Lifecycle @ Stripe (Remote, US)
-**Worth Applying** -- Strong lifecycle and funnel optimization chops, but lacks direct email/in-product campaign and B2B marketing depth that Stripe prioritizes.
-[View posting](https://stripe.com/jobs/search?gh_jid=8257502)
-
-- Top signal: Owned end-to-end D2C funnel for 60+ team, rebuilt lead scoring, and deployed retention interventions with 40% uplift—demonstrates lifecycle rigor and data-driven optimization.
-- Biggest gap: B2C EdTech GTM track record does not transfer directly to B2B SaaS lifecycle campaigns; email and in-product notification expertise not documented.
-- Missing keywords: B2B marketing experience (3+ years), Email marketing campaigns at scale, In-product notifications / direct mail, AI/ML-driven personalization techniques, Marketo, Salesloft, fintech
-
-### 68 -- Product Marketing Manager, Expressive Design @ Figma (San Francisco, CA • New York, NY • United States)
-**Worth Applying** -- Strong PMM fundamentals and cross-functional leadership, but EdTech-only domain depth and no demonstrated creative tools or designer-community marketing experience create a genuine gap.
-[View posting](https://boards.greenhouse.io/figma/jobs/6281209004?gh_jid=6281209004)
-
-- Top signal: P&L ownership across 5 markets + independent GTM strategy leadership at scale demonstrate commercial maturity and cross-functional influence Figma needs.
-- Biggest gap: Zero creative tools, design software, or designer-community marketing experience; EdTech domain depth does not transfer directly to Figma's creator-first positioning and workflows.
-- Missing keywords: creative software marketing, design tool positioning, designer community building, motion or prototyping product, product-led adoption for creators
-
-### 68 -- Senior Product Marketing Manager, Health Plans @ Qualtrics (United States (Remote))
-**Worth Applying** -- Strong GTM and positioning track record, but no healthcare domain depth and EdTech SaaS differs materially from enterprise health plan B2B.
-[View posting](https://www.qualtrics.com/careers/us/en/job/8460704?gh_jid=8460704)
-
-- Top signal: Owned full D2C funnel P&L across 5 markets with 25-38% acquisition growth; directly translates to full-funnel GTM accountability Qualtrics seeks.
-- Biggest gap: Zero healthcare or health plan verticalization; EdTech D2C is a different buyer class, decision cycle, and regulatory surface than enterprise payer B2B.
-- Missing keywords: healthcare domain knowledge, health plan buyer personas, member experience platform, payer vertical expertise, healthcare compliance/regulatory
-
-### 42 -- Senior Partner Manager - Channels (PubSec Distribution) @ Datadog (District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote)
-**Stretch** -- Strong GTM and growth pedigree, but zero Public Sector, distribution, or channel partner management experience—a fundamental mismatch for this Federal/SLED-focused PSM role.
-[View posting](https://careers.datadoghq.com/detail/8443291/?gh_jid=8443291)
-
-- Top signal: P&L ownership, funnel analytics rigor, and cross-functional deal ops align with the operational discipline this role demands.
-- Biggest gap: Zero channel partner, Public Sector, or government distribution experience—this is a specialist domain requiring domain-specific knowledge on day one.
-- Missing keywords: Public Sector / Federal / SLED, Carahsoft, Vertosoft, distribution partner management, GSA Schedule, SEWP, NASPO ValuePoint, Government procurement, contract vehicles, Reseller channel, distributor enablement
-
-### 42 -- Senior Partner Manager - Channels (PubSec Resellers) @ Datadog (District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote)
-**Stretch** -- Strong GTM and partner business acumen, but zero Federal reseller, PubSec procurement, or GSA/SEWP experience—the core requirement.
-[View posting](https://careers.datadoghq.com/detail/8438308/?gh_jid=8438308)
-
-- Top signal: Proven ability to own P&L, design GTM positioning, and scale cross-functional execution at scale (BYJU'S, PlanetSpark); transferred GTM discipline could accelerate partner pipeline once domain gap closes.
-- Biggest gap: No prior experience in Federal reseller networks, government contract vehicles (GSA/SEWP), or PubSec buying cycles—the foundational expertise this role demands on day one.
-- Missing keywords: Federal resellers, GSA Schedule, SEWP, Carahsoft, Public Sector procurement, VAR channel management
-
-### 42 -- Strategic Channel Manager, Southeast | Remote | US @ Grafanalabs (United States (Remote))
-**Stretch** -- Strong GTM and growth credentials, but channel partner sales and SaaS infrastructure are outside core domain; EdTech B2C experience doesn't directly transfer to partner-driven B2B channel model.
-[View posting](https://job-boards.greenhouse.io/grafanalabs/jobs/6284180004)
-
-- Top signal: P&L accountability across 5 city markets and consistent revenue growth at BYJU's scale (150M+ users) demonstrates ability to manage complex, multi-stakeholder GTM execution.
-- Biggest gap: No demonstrable channel partner sales, Systems Integrator relationship management, or SaaS infrastructure/open-source domain experience; career is 100% EdTech B2C/D2C, not B2B partner-driven.
-- Missing keywords: channel sales, partner enablement, systems integrators, co-sell motions, open source (direct), monitoring/observability
+- Top signal: P&L ownership across 5 markets + redesigned GTM positioning driving 25% sales growth shows integrated campaign capability and cross-functional leadership.
+- Biggest gap: JD explicitly requires hands-on execution in ≥2 of paid, CRM, incentives, organic search; candidate's depth is D2C funnel strategy, not channel-specific performance expertise.
+- Missing keywords: paid media (search, social, video), lifecycle marketing / retention, incrementality testing, media mix modeling, consumer tech marketplace at scale
 
 ## Top 15 all-time
 
