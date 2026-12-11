@@ -1,27 +1,19 @@
 # Job Radar
 
-Run: 2026-12-10T03:55:14.649548+00:00
+Run: 2026-12-11T06:22:58.738118+00:00
 
-Companies: 304 checked, 285 connected, 19 failed
-Estimated spend this run: $0.0145
+Companies: 304 checked, 284 connected, 20 failed
+Estimated spend this run: $0.0072
 
-## New this run (2)
+## New this run (1)
 
-### 68 -- Sales Enablement Manager @ Coinbase (Remote - USA)
-**Worth Applying** -- Strong GTM and cross-functional leadership but lacks direct sales enablement and institutional sales experience; EdTech D2C is adjacent but not institutional enterprise.
-[View posting](https://www.coinbase.com/careers/positions/8470451?gh_jid=8470451)
+### 71 -- Product Marketing Lead, Employee Benefits @ Gusto (Denver, CO - Hybrid; New York, NY - Hybrid)
+**Worth Applying** -- Strong GTM and growth foundation with proven P&L ownership, but lacks direct benefits industry expertise and deep SaaS B2B2C experience that this role explicitly requires.
+[View posting](https://job-boards.greenhouse.io/gusto/jobs/8473715)
 
-- Top signal: Rebuilt sales onboarding and enablement systems at PlanetSpark yielding 42% productivity uplift; scaled onboarding for 200+ reps to 45% conversion, demonstrating repeatable enablement program design.
-- Biggest gap: No explicit institutional sales enablement, complex deal support, or relationship-driven sales cycle experience; EdTech D2C is consumer-velocity, not enterprise relationship-based selling.
-- Missing keywords: Sales enablement strategy & roadmap, Institutional or enterprise sales support, Sales content platform management, Battlecards and objection-handling resources, Launch readiness and field communications cadence
-
-### 68 -- Senior Manager, Integrated Growth Marketing: GTM Lead @ Instacart (United States - Remote)
-**Worth Applying** -- Strong growth fundamentals and D2C funnel ownership, but lacks hands-on paid media/CRM channel depth and consumer tech scale that Instacart prioritizes.
-[View posting](https://instacart.careers/job/?gh_jid=8465676)
-
-- Top signal: P&L ownership across 5 markets + redesigned GTM positioning driving 25% sales growth shows integrated campaign capability and cross-functional leadership.
-- Biggest gap: JD explicitly requires hands-on execution in ≥2 of paid, CRM, incentives, organic search; candidate's depth is D2C funnel strategy, not channel-specific performance expertise.
-- Missing keywords: paid media (search, social, video), lifecycle marketing / retention, incrementality testing, media mix modeling, consumer tech marketplace at scale
+- Top signal: P&L ownership across 5 city markets with 25% sales growth redesign demonstrates the commercial strategy chops and cross-functional execution Gusto needs to build its benefits growth motion.
+- Biggest gap: Zero demonstrated domain expertise in employee benefits, health insurance, or 401(k)—this is a specialized vertical with distinct buyer psychology and regulatory nuance that EdTech GTM does not transfer to.
+- Missing keywords: health insurance expertise, 401(k) / retirement benefits, benefits industry knowledge, bundle/packaging strategy, SMB benefits buying behavior
 
 ## Top 15 all-time
 
