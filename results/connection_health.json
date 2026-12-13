@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-12-12T06:21:07.354729+00:00",
+  "run_at": "2026-12-13T05:01:02.341925+00:00",
   "summary": {
     "total": 304,
-    "connected": 283,
-    "failed": 21,
+    "connected": 282,
+    "failed": 22,
     "rate": "93%",
-    "estimated_spend": 0.0507,
-    "run_at": "2026-12-12T06:21:07.354729+00:00",
+    "estimated_spend": 0.0,
+    "run_at": "2026-12-13T05:01:02.341925+00:00",
     "skip_counts": {
-      "title": 814,
-      "location": 7,
+      "title": 17,
+      "location": 0,
       "age": 0,
       "years": 0,
       "hard_req": 0
@@ -20,7 +20,7 @@
       "name": "Jobgether",
       "token": "jobgether",
       "ats": "lever",
-      "jobs_found": 3728
+      "jobs_found": 3453
     },
     {
       "name": "Databricks",
@@ -32,7 +32,7 @@
       "name": "Stripe",
       "token": "stripe",
       "ats": "greenhouse",
-      "jobs_found": 734
+      "jobs_found": 732
     },
     {
       "name": "Anthropic",
@@ -44,7 +44,7 @@
       "name": "Cloudflare",
       "token": "cloudflare",
       "ats": "greenhouse",
-      "jobs_found": 553
+      "jobs_found": 551
     },
     {
       "name": "MongoDB",
@@ -74,7 +74,7 @@
       "name": "Zscaler",
       "token": "zscaler",
       "ats": "greenhouse",
-      "jobs_found": 347
+      "jobs_found": 348
     },
     {
       "name": "Elastic",
@@ -86,13 +86,13 @@
       "name": "Okta",
       "token": "okta",
       "ats": "greenhouse",
-      "jobs_found": 345
+      "jobs_found": 343
     },
     {
       "name": "Samsara",
       "token": "samsara",
       "ats": "greenhouse",
-      "jobs_found": 314
+      "jobs_found": 315
     },
     {
       "name": "Brex",
@@ -110,7 +110,7 @@
       "name": "Coinbase",
       "token": "coinbase",
       "ats": "greenhouse",
-      "jobs_found": 243
+      "jobs_found": 245
     },
     {
       "name": "Adyen",
@@ -140,7 +140,7 @@
       "name": "Qualtrics",
       "token": "qualtrics",
       "ats": "greenhouse",
-      "jobs_found": 215
+      "jobs_found": 213
     },
     {
       "name": "Horizon3 AI",
@@ -197,22 +197,22 @@
       "jobs_found": 147
     },
     {
+      "name": "Lightspeed Commerce",
+      "token": "lightspeedhq",
+      "ats": "ashby",
+      "jobs_found": 146
+    },
+    {
       "name": "Intercom",
       "token": "intercom",
       "ats": "greenhouse",
       "jobs_found": 142
     },
     {
-      "name": "Lightspeed Commerce",
-      "token": "lightspeedhq",
-      "ats": "ashby",
-      "jobs_found": 139
-    },
-    {
       "name": "Netskope",
       "token": "netskope",
       "ats": "greenhouse",
-      "jobs_found": 138
+      "jobs_found": 137
     },
     {
       "name": "10x Team",
@@ -224,7 +224,7 @@
       "name": "Pinterest",
       "token": "pinterest",
       "ats": "greenhouse",
-      "jobs_found": 131
+      "jobs_found": 130
     },
     {
       "name": "Klaviyo",
@@ -236,7 +236,7 @@
       "name": "Grafana Labs",
       "token": "grafanalabs",
       "ats": "greenhouse",
-      "jobs_found": 123
+      "jobs_found": 118
     },
     {
       "name": "Asana",
@@ -254,7 +254,7 @@
       "name": "Twilio",
       "token": "twilio",
       "ats": "greenhouse",
-      "jobs_found": 109
+      "jobs_found": 111
     },
     {
       "name": "Instacart",
@@ -302,7 +302,7 @@
       "name": "Payoneer",
       "token": "payoneer",
       "ats": "greenhouse",
-      "jobs_found": 94
+      "jobs_found": 93
     },
     {
       "name": "Five9",
@@ -407,6 +407,12 @@
       "jobs_found": 71
     },
     {
+      "name": "Dragos",
+      "token": "dragos",
+      "ats": "greenhouse",
+      "jobs_found": 66
+    },
+    {
       "name": "Zocdoc",
       "token": "zocdoc",
       "ats": "greenhouse",
@@ -415,12 +421,6 @@
     {
       "name": "Mercury",
       "token": "mercury",
-      "ats": "greenhouse",
-      "jobs_found": 65
-    },
-    {
-      "name": "Dragos",
-      "token": "dragos",
       "ats": "greenhouse",
       "jobs_found": 65
     },
@@ -647,12 +647,6 @@
       "jobs_found": 35
     },
     {
-      "name": "Upvest",
-      "token": "upvest",
-      "ats": "ashby",
-      "jobs_found": 35
-    },
-    {
       "name": "Attentive",
       "token": "attentive",
       "ats": "greenhouse",
@@ -661,6 +655,12 @@
     {
       "name": "Mento",
       "token": "mento",
+      "ats": "ashby",
+      "jobs_found": 34
+    },
+    {
+      "name": "Upvest",
+      "token": "upvest",
       "ats": "ashby",
       "jobs_found": 34
     },
@@ -704,12 +704,6 @@
       "name": "GoFundMe",
       "token": "gofundme",
       "ats": "greenhouse",
-      "jobs_found": 30
-    },
-    {
-      "name": "Zopa",
-      "token": "zopa",
-      "ats": "lever",
       "jobs_found": 30
     },
     {
@@ -1780,6 +1774,11 @@
       "name": "Sana",
       "token": "sana-roles",
       "reason": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/sana-roles?includeCompensation=true"
+    },
+    {
+      "name": "Zopa",
+      "token": "zopa",
+      "reason": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=10)"
     },
     {
       "name": "Iterable",
