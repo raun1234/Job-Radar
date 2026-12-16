@@ -1,75 +1,59 @@
 # Job Radar
 
-Run: 2026-12-15T10:32:35.590330+00:00
+Run: 2026-12-16T06:20:02.050834+00:00
 
 Companies: 304 checked, 283 connected, 21 failed
-Estimated spend this run: $0.0579
+Estimated spend this run: $0.0424
 
-## New this run (8)
+## New this run (6)
 
-### 76 -- GTM Strategy & Ops, Frontier - Market Intelligence @ Anthropic (San Francisco, CA | New York City, NY)
-**Strong Fit** -- Manager-level GTM strategist with direct P&L ownership and cross-functional launch experience, though lacks explicit AI/frontier tech domain depth and venture/high-velocity tech exposure.
-[View posting](https://job-boards.greenhouse.io/anthropic/jobs/5506708008)
+### 73 -- Product Marketing Manager (B2B) @ Salsify (Remote - US)
+**Worth Applying** -- Strong GTM and positioning skills, but lacks B2B industrial/manufacturing domain depth and PMM-specific collateral ownership track record.
+[View posting](https://www.salsify.com/careers/current-listings?gh_jid=8985074002)
 
-- Top signal: P&L ownership across 5 markets + proven ability to diagnose GTM leaks, redesign sequences, and measure lift quantitatively at scale.
-- Biggest gap: No explicit experience with frontier AI products, adoption curves, or B2B enterprise motion; EdTech D2C is a lateral bridge, not direct proof.
-- Missing keywords: AI/frontier tech product adoption, venture/high-velocity scaling, investment thesis authorship, B2B SaaS GTM, market research/segmentation at scale
+- Top signal: Owned end-to-end D2C funnel with 60+ cross-functional team and 45% conversion rate; direct positioning redesign drove 25% sales growth.
+- Biggest gap: No demonstrated experience in B2B industrial/manufacturing or retailer/distributor ecosystems; PMM role emphasizes collateral ownership and demand gen coordination, both light in profile.
+- Missing keywords: collateral development, case studies, analyst relations, demand generation campaigns, industrial/manufacturing domain, digital shelf expertise
 
-### 68 -- Product Marketing Manager, Machine Learning @ Databricks (West Coast - United States) (deprioritized company)
-**Worth Applying** -- Strong GTM and growth foundation with analytics chops, but lacks hands-on ML/MLOps domain depth and technical credibility signals needed for this ML-specialist PMM role.
-[View posting](https://databricks.com/company/careers/open-positions/job?gh_jid=8984329002)
+### 71 -- Product Marketing Manager, Hotels and S&E @ Toast (Remote- US)
+**Worth Applying** -- Strong GTM and segment ownership experience, but lacks direct hospitality/complex B2B enterprise PMM depth and no Hotels/S&E or PMS integration exposure.
+[View posting](https://careers.toasttab.com/jobs?gh_jid=8476794)
 
-- Top signal: Proven ability to redesign GTM positioning and drive 25%+ sales growth; GEO research demonstrates current AI platform fluency; MBA + analytics coursework show technical learning velocity.
-- Biggest gap: No hands-on ML lifecycle domain credibility (no prior work at ML platforms, data tools, or with ML practitioners); lacks evidence of translating model training, deployment, or MLOps concepts into messaging.
-- Missing keywords: MLOps, model training and experiment tracking, model deployment and serving, feature engineering, model governance, generative AI and agent workloads, data/AI platform experience
+- Top signal: P&L ownership across 5 markets + end-to-end D2C funnel leadership at scale (60+ team, 150M user base) demonstrates segment strategy and cross-functional execution Toast needs.
+- Biggest gap: Zero hospitality, hotels, or complex enterprise B2B PMM experience; EdTech D2C is fundamentally different from long, multi-stakeholder property/venue buying cycles.
+- Missing keywords: enterprise sales cycles, property management system (PMS) integrations, hospitality or hotels vertical, multi-stakeholder buying committees, sports & entertainment venue operators
 
-### 68 -- OpenRouter Enterprise Product Marketing Manager @ Stripe (SF, NY, Seattle, Remote)
-**Worth Applying** -- Strong GTM and positioning chops with EdTech scale, but lacks explicit enterprise infrastructure/AI platform PMM depth and developer-tool marketing proof.
-[View posting](https://stripe.com/jobs/search?gh_jid=8445166)
+### 68 -- Senior Product Marketing Manager,  Voice of Patient @ Qualtrics (United States (Remote))
+**Worth Applying** -- Strong GTM and growth leadership but lacks healthcare domain depth and CAHPS/regulatory measurement expertise that posting prioritizes.
+[View posting](https://www.qualtrics.com/careers/us/en/job/8487662?gh_jid=8487662)
 
-- Top signal: Owned end-to-end D2C funnel and international multi-market GTM with P&L accountability; positioned and launched new messaging that drove 25% sales uplift—directly mirrors enterprise launch and narrative ownership.
-- Biggest gap: No explicit infrastructure, AI platform, or developer-tool PMM experience; lacks evidence of running enterprise customer reference or advocacy programs at scale.
-- Missing keywords: developer platform marketing, infrastructure product marketing, enterprise deal narrative, custom proof building, win/loss analysis
+- Top signal: 8+ years progressive GTM ownership across messaging, positioning redesign, and international multi-segment campaigns at scale; proven ability to rapidly learn new markets.
+- Biggest gap: Zero healthcare domain experience; posting explicitly requires deep understanding of health systems, CAHPS, regulatory compliance, and care team workflows that candidate has not demonstrated.
+- Missing keywords: CAHPS and regulatory measurement, healthcare provider operations, patient experience measurement, care delivery workflows, health system buyer psychology
 
-### 52 -- Regional Alliance Manager, Enterprise West @ Okta (Bellevue, WA, United States; Colorado Remote; Oregon Remote; San Francisco, CA, United States)
-**Stretch** -- Strong GTM and growth foundation, but lacks direct partner/alliance channel experience and enterprise sales infrastructure familiarity that this role demands.
-[View posting](https://www.okta.com/company/careers/job-listing/?gh_jid=8486450)
+### 52 -- Revenue Operations Manager @ Fivetran (Remote, Texas, United States, AMER)
+**Stretch** -- Strong GTM and analytics foundation, but revenue operations role demands deep RevOps/field ops systems expertise and SQL proficiency Raunak hasn't demonstrated at scale.
+[View posting](https://www.fivetran.com/careers/job?gh_jid=8235731003)
 
-- Top signal: Proven ability to redesign GTM positioning, own P&L across markets, and drive 38% acquisition uplift through cross-functional execution.
-- Biggest gap: Zero hands-on experience with indirect channel, partner enablement, or joint deal pipelines—this role's core accountability; EdTech and direct-motion background do not translate to enterprise partner orchestration.
-- Missing keywords: partner/channel management, co-sell execution, deal registration, alliance revenue forecasting, presales/services alignment
+- Top signal: Proven CRM-driven lead scoring, funnel optimization, and KPI dashboard ownership at scale; hands-on analytics mindset and cross-functional execution discipline.
+- Biggest gap: No demonstrated RevOps or post-sales operations leadership; SQL and Looker listed as required, but candidate shows strength in Salesforce/Excel analytics only.
+- Missing keywords: SQL, Clari, Looker, Omni, capacity modeling, post-sales operations, churn forecasting, field operations
 
-### 52 -- Senior Product Marketing Specialist, Technical Marketing @ Okta (San Francisco, CA, United States)
-**Stretch** -- Strong GTM and growth foundation, but lacks hands-on technical demo-building, IAM domain depth, and developer platform experience required for technical marketing at Okta.
-[View posting](https://www.okta.com/company/careers/job-listing/?gh_jid=8486467)
+### 52 -- Revenue Operations Manager @ Fivetran (Remote, California, United States, AMER)
+**Stretch** -- Strong GTM and analytics foundation, but RevOps role demands specialized forecasting, CSA-centric metrics, and retention/churn expertise outside candidate's direct experience.
+[View posting](https://www.fivetran.com/careers/job?gh_jid=8235735003)
 
-- Top signal: GEO research and AI platform visibility work is rare at manager level and aligns with Okta's AI-forward positioning; proven ability to reshape GTM positioning and lead cross-functional teams.
-- Biggest gap: No evidence of building technical demos, writing developer-focused content, or hands-on experience with identity/access management, authentication protocols, or enterprise security workflows that are core to the role.
-- Missing keywords: hands-on API/webhook demo development, OIDC, SAML, SCIM technical standards, Active Directory, Azure AD, LDAP, developer/architect/security leader audience marketing, IAM industry landscape and competitive positioning
+- Top signal: Built CRM-based KPI dashboards and performance systems at BYJU'S and PlanetSpark; hands-on Salesforce, funnel analytics, and cross-functional execution at scale.
+- Biggest gap: No post-sales ops, CSA, or retention/churn expertise; role demands deep knowledge of CSA coverage models and net/gross retention forecasting Raunak has not publicly demonstrated.
+- Missing keywords: retention forecasting, churn analysis, CSA productivity metrics, Clari, Omni, net retention, post-sales operations, customer success management
 
-### 51 -- OpenRouter Developer Product Marketing Manager @ Stripe (SF, NYC, Seattle, Remote)
-**Stretch** -- Strong GTM and growth pedigree, but lacks the core PMM foundation and developer-tools PLG experience this role demands.
-[View posting](https://stripe.com/jobs/search?gh_jid=8445145)
+### 42 -- Alliance & Partnerships Manager III, Capital Markets (R-20183) @ Dnb (Florham Park - New Jersey - United States)
+**Stretch** -- Strong GTM and growth background, but lacks direct B2B2B partnership ecosystem experience and capital markets domain knowledge required for this role.
+[View posting](https://jobs.lever.co/dnb/f6233c57-fa6b-449d-8b8c-a829fab0765d)
 
-- Top signal: Generative Engine Optimization research at BU demonstrates hands-on AI platform expertise and familiarity with AI product storytelling to non-technical audiences.
-- Biggest gap: No prior PMM role, PLG experience, or developer-tools background; profile is growth/BD-led EdTech, not self-serve developer infrastructure.
-- Missing keywords: product-led growth (PLG), developer tools, API documentation, self-serve motion, hands-on LLM API experience
-
-### 51 -- Marketing Operations Manager (tvScientific)  @ Pinterest (San Francisco, CA, US; New York, NY, US)
-**Stretch** -- Strong GTM and CRM fundamentals, but Marketing Ops is a specialized function requiring deeper MarTech stack ownership than candidate's GTM/growth background demonstrates.
-[View posting](https://www.pinterestcareers.com/jobs/?gh_jid=8130614)
-
-- Top signal: Proven CRM-driven lead scoring, conversion optimization, and cross-functional execution at scale; strong analytics and dashboard-building mindset.
-- Biggest gap: No hands-on MarTech stack ownership experience; candidate is GTM strategist/growth leader, not marketing operations technologist—fundamentally different function.
-- Missing keywords: HubSpot, Pardot, metadata.io, lead lifecycle design, attribution modeling, marketing tech stack architecture, campaign operations, data governance
-
-### 42 -- Strategic Business Development Lead, Cyber @ Anthropic (New York City, NY; San Francisco, CA; Seattle, WA)
-**Stretch** -- Strong GTM and growth chops, but zero cybersecurity domain expertise and no demonstrated strategic partnership/deal-closing track record at the complexity Anthropic requires.
-[View posting](https://job-boards.greenhouse.io/anthropic/jobs/5510787008)
-
-- Top signal: P&L accountability across 5 city markets and 60+ cross-functional team leadership demonstrates commercial rigor and stakeholder alignment at scale.
-- Biggest gap: No cybersecurity ecosystem knowledge, no track record originating or closing strategic partnership deals, and zero CISO or security leader relationships—core requirements for a cyber partnerships role at Anthropic.
-- Missing keywords: cybersecurity domain expertise, strategic partnerships, deal structuring and negotiation, CISO relationships, enterprise security buying motion
+- Top signal: P&L ownership across 5 markets and proven ability to redesign GTM positioning for 25% sales growth shows commercial maturity and cross-functional leadership at scale.
+- Biggest gap: No direct experience managing partner channels, alliance revenue retention, or B2B2B ecosystems; EdTech D2C funnel is not transferable to capital markets data partnerships.
+- Missing keywords: strategic partnerships, alliance management, partner ecosystem, capital markets, B2B2B revenue
 
 ## Top 15 all-time
 
