@@ -1,59 +1,19 @@
 # Job Radar
 
-Run: 2026-12-16T06:20:02.050834+00:00
+Run: 2026-12-16T21:30:52.655882+00:00
 
 Companies: 304 checked, 283 connected, 21 failed
-Estimated spend this run: $0.0424
+Estimated spend this run: $0.0060
 
-## New this run (6)
+## New this run (1)
 
-### 73 -- Product Marketing Manager (B2B) @ Salsify (Remote - US)
-**Worth Applying** -- Strong GTM and positioning skills, but lacks B2B industrial/manufacturing domain depth and PMM-specific collateral ownership track record.
-[View posting](https://www.salsify.com/careers/current-listings?gh_jid=8985074002)
+### 28 -- Channel Manager @ Culligan-Uk-Limited ()
+**Weak Fit** -- Channel Manager role requires B2B channel operations and distributor management; candidate's strength is D2C GTM and direct sales enablement.
+[View posting](https://apply.workable.com/j/87C8537901)
 
-- Top signal: Owned end-to-end D2C funnel with 60+ cross-functional team and 45% conversion rate; direct positioning redesign drove 25% sales growth.
-- Biggest gap: No demonstrated experience in B2B industrial/manufacturing or retailer/distributor ecosystems; PMM role emphasizes collateral ownership and demand gen coordination, both light in profile.
-- Missing keywords: collateral development, case studies, analyst relations, demand generation campaigns, industrial/manufacturing domain, digital shelf expertise
-
-### 71 -- Product Marketing Manager, Hotels and S&E @ Toast (Remote- US)
-**Worth Applying** -- Strong GTM and segment ownership experience, but lacks direct hospitality/complex B2B enterprise PMM depth and no Hotels/S&E or PMS integration exposure.
-[View posting](https://careers.toasttab.com/jobs?gh_jid=8476794)
-
-- Top signal: P&L ownership across 5 markets + end-to-end D2C funnel leadership at scale (60+ team, 150M user base) demonstrates segment strategy and cross-functional execution Toast needs.
-- Biggest gap: Zero hospitality, hotels, or complex enterprise B2B PMM experience; EdTech D2C is fundamentally different from long, multi-stakeholder property/venue buying cycles.
-- Missing keywords: enterprise sales cycles, property management system (PMS) integrations, hospitality or hotels vertical, multi-stakeholder buying committees, sports & entertainment venue operators
-
-### 68 -- Senior Product Marketing Manager,  Voice of Patient @ Qualtrics (United States (Remote))
-**Worth Applying** -- Strong GTM and growth leadership but lacks healthcare domain depth and CAHPS/regulatory measurement expertise that posting prioritizes.
-[View posting](https://www.qualtrics.com/careers/us/en/job/8487662?gh_jid=8487662)
-
-- Top signal: 8+ years progressive GTM ownership across messaging, positioning redesign, and international multi-segment campaigns at scale; proven ability to rapidly learn new markets.
-- Biggest gap: Zero healthcare domain experience; posting explicitly requires deep understanding of health systems, CAHPS, regulatory compliance, and care team workflows that candidate has not demonstrated.
-- Missing keywords: CAHPS and regulatory measurement, healthcare provider operations, patient experience measurement, care delivery workflows, health system buyer psychology
-
-### 52 -- Revenue Operations Manager @ Fivetran (Remote, Texas, United States, AMER)
-**Stretch** -- Strong GTM and analytics foundation, but revenue operations role demands deep RevOps/field ops systems expertise and SQL proficiency Raunak hasn't demonstrated at scale.
-[View posting](https://www.fivetran.com/careers/job?gh_jid=8235731003)
-
-- Top signal: Proven CRM-driven lead scoring, funnel optimization, and KPI dashboard ownership at scale; hands-on analytics mindset and cross-functional execution discipline.
-- Biggest gap: No demonstrated RevOps or post-sales operations leadership; SQL and Looker listed as required, but candidate shows strength in Salesforce/Excel analytics only.
-- Missing keywords: SQL, Clari, Looker, Omni, capacity modeling, post-sales operations, churn forecasting, field operations
-
-### 52 -- Revenue Operations Manager @ Fivetran (Remote, California, United States, AMER)
-**Stretch** -- Strong GTM and analytics foundation, but RevOps role demands specialized forecasting, CSA-centric metrics, and retention/churn expertise outside candidate's direct experience.
-[View posting](https://www.fivetran.com/careers/job?gh_jid=8235735003)
-
-- Top signal: Built CRM-based KPI dashboards and performance systems at BYJU'S and PlanetSpark; hands-on Salesforce, funnel analytics, and cross-functional execution at scale.
-- Biggest gap: No post-sales ops, CSA, or retention/churn expertise; role demands deep knowledge of CSA coverage models and net/gross retention forecasting Raunak has not publicly demonstrated.
-- Missing keywords: retention forecasting, churn analysis, CSA productivity metrics, Clari, Omni, net retention, post-sales operations, customer success management
-
-### 42 -- Alliance & Partnerships Manager III, Capital Markets (R-20183) @ Dnb (Florham Park - New Jersey - United States)
-**Stretch** -- Strong GTM and growth background, but lacks direct B2B2B partnership ecosystem experience and capital markets domain knowledge required for this role.
-[View posting](https://jobs.lever.co/dnb/f6233c57-fa6b-449d-8b8c-a829fab0765d)
-
-- Top signal: P&L ownership across 5 markets and proven ability to redesign GTM positioning for 25% sales growth shows commercial maturity and cross-functional leadership at scale.
-- Biggest gap: No direct experience managing partner channels, alliance revenue retention, or B2B2B ecosystems; EdTech D2C funnel is not transferable to capital markets data partnerships.
-- Missing keywords: strategic partnerships, alliance management, partner ecosystem, capital markets, B2B2B revenue
+- Top signal: P&L ownership and cross-functional sales operations leadership demonstrate commercial accountability, but applied to direct funnel, not channel.
+- Biggest gap: Fundamental role mismatch: candidate is GTM strategist with D2C funnel expertise; role requires B2B channel operations, partner enablement, and indirect revenue management—completely different function and playbook.
+- Missing keywords: channel partner management, distributor recruitment, territory management, indirect sales, reseller performance
 
 ## Top 15 all-time
 

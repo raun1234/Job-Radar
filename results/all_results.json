@@ -30886,5 +30886,63 @@
     "deprioritized": false,
     "new_grad_program": false,
     "found_at": "2026-12-16T06:19:50.534267+00:00"
+  },
+  {
+    "job": {
+      "id": "wk:culligan-uk-limited:87C8537901",
+      "company": "culligan-uk-limited",
+      "title": "Channel Manager",
+      "location": "",
+      "url": "https://apply.workable.com/j/87C8537901",
+      "description": "",
+      "salary": "",
+      "work_type": "",
+      "seniority": "Manager",
+      "posted_at": "2026-12-16"
+    },
+    "result": {
+      "overall_score": 28,
+      "verdict": "Weak Fit",
+      "verdict_note": "Channel Manager role requires B2B channel operations and distributor management; candidate's strength is D2C GTM and direct sales enablement.",
+      "breakdown": [
+        {
+          "category": "Title & Seniority Match",
+          "score": 35,
+          "note": "Manager level confirmed, but Channel Manager is operational role; candidate is GTM/growth strategist, not channel ops."
+        },
+        {
+          "category": "Skills & Keyword Match",
+          "score": 22,
+          "note": "GTM, positioning, sales enablement present; missing channel partner management, distributor recruitment, territory management, indirect sales."
+        },
+        {
+          "category": "Domain & Industry Fit",
+          "score": 18,
+          "note": "EdTech D2C and B2C SaaS background; Culligan is water treatment B2B with established dealer/distributor network, entirely different motion."
+        },
+        {
+          "category": "Track Record Fit",
+          "score": 32,
+          "note": "P&L and funnel optimization proven; no evidence of channel partner enablement, reseller performance management, or indirect revenue."
+        },
+        {
+          "category": "Eligibility Fit",
+          "score": 25,
+          "note": "Requires H1B sponsorship; Culligan (private, regional) unlikely to sponsor for non-core role; no UK work right to work either."
+        }
+      ],
+      "missing_keywords": [
+        "channel partner management",
+        "distributor recruitment",
+        "territory management",
+        "indirect sales",
+        "reseller performance"
+      ],
+      "top_signal": "P&L ownership and cross-functional sales operations leadership demonstrate commercial accountability, but applied to direct funnel, not channel.",
+      "biggest_gap": "Fundamental role mismatch: candidate is GTM strategist with D2C funnel expertise; role requires B2B channel operations, partner enablement, and indirect revenue management\u2014completely different function and playbook."
+    },
+    "deprioritized": false,
+    "new_grad_program": false,
+    "found_at": "2026-12-16T21:30:21.779643+00:00"
   }
 ]
