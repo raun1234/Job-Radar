@@ -1,19 +1,51 @@
 # Job Radar
 
-Run: 2026-12-16T21:30:52.655882+00:00
+Run: 2026-12-17T18:13:22.859692+00:00
 
-Companies: 304 checked, 283 connected, 21 failed
-Estimated spend this run: $0.0060
+Companies: 304 checked, 282 connected, 22 failed
+Estimated spend this run: $0.0350
 
-## New this run (1)
+## New this run (5)
 
-### 28 -- Channel Manager @ Culligan-Uk-Limited ()
-**Weak Fit** -- Channel Manager role requires B2B channel operations and distributor management; candidate's strength is D2C GTM and direct sales enablement.
-[View posting](https://apply.workable.com/j/87C8537901)
+### 71 -- Business Operations and Growth Lead @ Airbnb (United States )
+**Worth Applying** -- Strong GTM and cross-functional leadership, but lacks the 10+ years requirement and business operations/analytics depth this Airbnb role emphasizes.
+[View posting](https://careers.airbnb.com/positions/8474214?gh_jid=8474214)
 
-- Top signal: P&L ownership and cross-functional sales operations leadership demonstrate commercial accountability, but applied to direct funnel, not channel.
-- Biggest gap: Fundamental role mismatch: candidate is GTM strategist with D2C funnel expertise; role requires B2B channel operations, partner enablement, and indirect revenue management—completely different function and playbook.
-- Missing keywords: channel partner management, distributor recruitment, territory management, indirect sales, reseller performance
+- Top signal: P&L ownership across 5 markets, 38% acquisition lift, and demonstrated ability to align 60+ person cross-functional teams on GTM execution.
+- Biggest gap: Posting emphasizes 10+ years and deep business analytics/data-modeling background; candidate has 8+ years with stronger GTM/growth than ops/analytics foundation.
+- Missing keywords: business operations, data-modeling, business analytics, macro/micro trend analysis, marketplace dynamics, supply-demand optimization, post-mortem process, AI data analysis tools
+
+### 68 -- Business Operations and Growth Lead @ Airbnb (United States )
+**Worth Applying** -- Strong GTM and cross-functional leadership, but lacks the 10+ years requirement and business operations/data-modeling depth Airbnb emphasizes.
+[View posting](https://careers.airbnb.com/positions/8474208?gh_jid=8474208)
+
+- Top signal: P&L ownership across 5 markets and proven ability to align cross-functional teams (60+ member teams) on GTM execution and narrative.
+- Biggest gap: Posting demands 10+ years, business operations/data-modeling expertise, and marketplace operations experience; candidate has 8 years and EdTech D2C focus without supply-side platform background.
+- Missing keywords: data modeling, business operations, marketplace dynamics, supply-side growth, regional scaling
+
+### 68 -- Growth Marketing Manager @ Figma (San Francisco, CA • New York, NY • United States)
+**Worth Applying** -- Strong growth fundamentals and D2C funnel expertise, but lacks direct creator/affiliate campaign track record and AI-native builder experience that Figma emphasizes.
+[View posting](https://boards.greenhouse.io/figma/jobs/6281440004?gh_jid=6281440004)
+
+- Top signal: 38% customer acquisition lift via multi-channel GTM redesign and 40% retention improvement show scrappy, data-driven experimentation mindset Figma values.
+- Biggest gap: No direct experience recruiting, managing, or scaling creator or affiliate partnerships—a core pillar of this role—and GEO research is research, not shipped AI-native product marketing.
+- Missing keywords: creator partnerships, affiliate programs, influencer campaigns, brand lift studies, AI-builder mindset (demonstrated shipping, not research)
+
+### 52 -- Sr. Revenue Operations Manager @ Clever (San Francisco, CA, OR Anywhere in the Continental U.S.)
+**Stretch** -- Strong GTM and EdTech background, but lacks the 5-8 years of dedicated Revenue Operations and Salesforce administration depth this role requires.
+[View posting](https://www.clever.com/about/careers?gh_jid=8477717)
+
+- Top signal: EdTech expertise and 6+ years driving funnel optimization, international expansion, and cross-functional GTM execution at two scaled EdTech platforms; strong analytics and dashboard discipline.
+- Biggest gap: No documented RevOps title, Salesforce admin certification, or hands-on experience rolling out sales operations systems (Gong, territory tools, forecasting models) to large teams—core pillars of this role.
+- Missing keywords: Revenue Operations (dedicated experience), Salesforce administration (hands-on), Territory management and quota-setting, Gong or sales engagement platforms, Change management at scale
+
+### 48 -- Product Marketing Manager @ Talentpluto ()
+**Stretch** -- Strong GTM and growth credentials, but posting lacks detail on scope, seniority level, or visa sponsorship appetite—making fit assessment uncertain.
+[View posting](https://apply.workable.com/j/AFED0B5F02)
+
+- Top signal: 8+ years progressive GTM ownership with P&L accountability and international pipeline management; GEO expertise is rare differentiator.
+- Biggest gap: Posting contains almost no detail—company size, visa stance, product domain, and PMM scope are all unknown, making a confident assessment impossible.
+- Missing keywords: posting provides no job description to assess gaps, unable to evaluate technical tool requirements, industry/product context missing, team size and scope undefined, visa sponsorship appetite unknown
 
 ## Top 15 all-time
 
