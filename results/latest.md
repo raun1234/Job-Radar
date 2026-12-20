@@ -1,43 +1,11 @@
 # Job Radar
 
-Run: 2026-12-19T17:27:43.296266+00:00
+Run: 2026-12-20T17:36:46.075615+00:00
 
 Companies: 304 checked, 282 connected, 22 failed
-Estimated spend this run: $0.0290
+Estimated spend this run: $0.0000
 
-## New this run (4)
-
-### 76 -- Senior Product Marketing Manager, AI Interviewing @ Greenhouse (Anywhere in the United States)
-**Strong Fit** -- Proven 0-to-1 GTM expertise and EdTech D2C funnel ownership align well; AI credibility from GEO research is a genuine differentiator; visa sponsorship at a large public company is manageable.
-[View posting](https://job-boards.greenhouse.io/greenhouse/jobs/8383201?gh_jid=8383201)
-
-- Top signal: GEO research and hands-on AI platform credibility directly map to 'credible on complex topic' and 'AI adopter' requirements; 0-to-1 D2C funnel ownership at BYJU's proves ability to build repeatable pitch from unclear market.
-- Biggest gap: No B2B SaaS or HR-tech domain experience; recruiting/talent-acquisition category knowledge and ability to navigate fairness/bias/regulatory messaging in hiring are unproven.
-- Missing keywords: B2B SaaS expansion, Recruiting / talent acquisition domain, Fairness and bias in AI, Regulatory/compliance messaging, HR technology category
-
-### 73 -- Senior Product Marketing Manager, Sourcing @ Greenhouse (Anywhere in the United States)
-**Worth Applying** -- Strong GTM and positioning fundamentals, but lacks direct SaaS B2B enterprise experience and HR/recruiting domain depth that this 0-to-1 sourcing role demands.
-[View posting](https://job-boards.greenhouse.io/greenhouse/jobs/8502593?gh_jid=8502593)
-
-- Top signal: Proven ability to redesign GTM positioning and messaging that drove 25% sales growth; direct experience with competitive intelligence and customer segmentation at scale.
-- Biggest gap: No direct experience in HR, recruiting, SaaS enterprise B2B, or hiring ecosystem; EdTech D2C funnel motion does not translate directly to recruiter/sourcer buying behavior and deal complexity.
-- Missing keywords: enterprise sales motion, recruiter and sourcer personas, competitive positioning vs. ATS incumbents, HR/HCM market knowledge, pricing and packaging strategy (B2B SaaS)
-
-### 68 -- Growth Marketing Manager, Product-Led Growth @ Prompt (Remote)
-**Worth Applying** -- Strong PLG and lifecycle fundamentals with proven SaaS funnel ownership, but lacks direct in-app messaging and healthcare domain experience that posting emphasizes.
-[View posting](https://jobs.ashbyhq.com/Prompt/4c4f3206-a3a7-456d-a2e0-4017640bf193)
-
-- Top signal: Owned end-to-end D2C funnel for 60+ team, rebuilt lead scoring (+27% conversion), and deployed retention interventions (+40%)—exact funnel rigor PLG demands.
-- Biggest gap: No hands-on Pendo, in-app guides, or PLG-specific tool experience; EdTech B2C focus does not transfer directly to B2B SaaS small-business selling motion.
-- Missing keywords: Pendo or in-app messaging platform experience, Healthcare or outpatient therapy domain, Freemium or self-serve trial design ownership, Product-qualified leads (PQL) routing and definition, HubSpot lifecycle automation (has Salesforce only)
-
-### 28 -- Senior Product Marketing Manager, National Impact @ Robinhood (Menlo Park, CA; New York, NY)
-**Weak Fit** -- Requires H1B sponsorship when posting explicitly mandates U.S. citizenship; lacks fintech/financial services domain depth and consumer-at-scale adoption proof.
-[View posting](https://boards.greenhouse.io/robinhood/jobs/8404508?t=gh_src=&gh_jid=8404508)
-
-- Top signal: 8+ years GTM strategy leadership with P&L accountability and proven funnel optimization across acquisition-to-retention; GEO research signals AI tool fluency.
-- Biggest gap: U.S. citizenship required; candidate needs H1B sponsorship. Additionally, zero fintech/financial services or regulated compliance marketing experience; EdTech domain does not transfer to consumer finance at national scale.
-- Missing keywords: consumer fintech, financial services, regulated environment compliance, government co-marketing, national-scale adoption proof, U.S. citizenship
+## No new matching postings this run.
 
 ## Top 15 all-time
 
