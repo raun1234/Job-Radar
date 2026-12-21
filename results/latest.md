@@ -1,6 +1,6 @@
 # Job Radar
 
-Run: 2026-12-20T17:36:46.075615+00:00
+Run: 2026-12-21T21:26:33.047816+00:00
 
 Companies: 304 checked, 282 connected, 22 failed
 Estimated spend this run: $0.0000
