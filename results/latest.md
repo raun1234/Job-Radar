@@ -1,11 +1,19 @@
 # Job Radar
 
-Run: 2026-12-21T21:26:33.047816+00:00
+Run: 2026-12-22T19:49:00.141202+00:00
 
-Companies: 304 checked, 282 connected, 22 failed
-Estimated spend this run: $0.0000
+Companies: 304 checked, 281 connected, 23 failed
+Estimated spend this run: $0.0072
 
-## No new matching postings this run.
+## New this run (1)
+
+### 68 -- Commercial Strategy & Operations Manager, AMER Field Operations @ Wizinc (Remote - USA) (deprioritized company)
+**Worth Applying** -- Strong GTM and P&L chops, but sales ops team leadership and enterprise sales cycle experience are gaps in an otherwise qualified profile.
+[View posting](https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006)
+
+- Top signal: P&L ownership across 5 markets + proven ability to build KPI dashboards and compress sales decision cycles for rapid scaling.
+- Biggest gap: No direct experience managing or building a sales operations team, and EdTech D2C background lacks enterprise field ops depth that this AMER-focused role requires.
+- Missing keywords: sales operations team leadership and hiring, territory design and quota setting, sales compensation and commission structures, enterprise sales cycle, field operations management
 
 ## Top 15 all-time
 
