@@ -1,19 +1,19 @@
 # Job Radar
 
-Run: 2026-12-22T19:49:00.141202+00:00
+Run: 2026-12-23T19:27:36.717162+00:00
 
 Companies: 304 checked, 281 connected, 23 failed
-Estimated spend this run: $0.0072
+Estimated spend this run: $0.0073
 
 ## New this run (1)
 
-### 68 -- Commercial Strategy & Operations Manager, AMER Field Operations @ Wizinc (Remote - USA) (deprioritized company)
-**Worth Applying** -- Strong GTM and P&L chops, but sales ops team leadership and enterprise sales cycle experience are gaps in an otherwise qualified profile.
-[View posting](https://www.wiz.io/careers/job/4737417006/:title?gh_jid=4737417006)
+### 76 -- [Contract] Product Marketing Manager @ Clever (San Francisco, CA, OR Anywhere in the Continental U.S.)
+**Strong Fit** -- Deep EdTech GTM and product launch expertise directly matches contract scope; visa sponsorship and part-time hours create minor friction for a Kahoot! company.
+[View posting](https://www.clever.com/about/careers?gh_jid=8496985)
 
-- Top signal: P&L ownership across 5 markets + proven ability to build KPI dashboards and compress sales decision cycles for rapid scaling.
-- Biggest gap: No direct experience managing or building a sales operations team, and EdTech D2C background lacks enterprise field ops depth that this AMER-focused role requires.
-- Missing keywords: sales operations team leadership and hiring, territory design and quota setting, sales compensation and commission structures, enterprise sales cycle, field operations management
+- Top signal: P&L ownership across 5 markets + 25% GTM repositioning lift at BYJU's demonstrates exactly the launch rigor and cross-team coordination Clever needs.
+- Biggest gap: Contract sponsorship friction: H1B visa timeline may not align cleanly with 6-month interim engagement, and part-time hours could create compliance complexity for large company.
+- Missing keywords: webinar delivery and presenter coaching, partner co-marketing program management, executive business reviews (EBRs), admin/IT buyer personas, cybersecurity messaging
 
 ## Top 15 all-time
 
