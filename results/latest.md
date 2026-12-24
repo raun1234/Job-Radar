@@ -1,19 +1,35 @@
 # Job Radar
 
-Run: 2026-12-23T19:27:36.717162+00:00
+Run: 2026-12-24T19:22:47.476362+00:00
 
-Companies: 304 checked, 281 connected, 23 failed
-Estimated spend this run: $0.0073
+Companies: 304 checked, 282 connected, 22 failed
+Estimated spend this run: $0.0205
 
-## New this run (1)
+## New this run (3)
 
-### 76 -- [Contract] Product Marketing Manager @ Clever (San Francisco, CA, OR Anywhere in the Continental U.S.)
-**Strong Fit** -- Deep EdTech GTM and product launch expertise directly matches contract scope; visa sponsorship and part-time hours create minor friction for a Kahoot! company.
-[View posting](https://www.clever.com/about/careers?gh_jid=8496985)
+### 76 -- Product Marketing Lead @ Affirm (Remote US)
+**Strong Fit** -- Proven GTM ownership and cross-functional leadership in B2C align well; B2B payments/fintech domain gap is offset by demonstrated product launch execution and merchant-facing strategy work.
+[View posting](https://job-boards.greenhouse.io/affirm/jobs/8236615003)
 
-- Top signal: P&L ownership across 5 markets + 25% GTM repositioning lift at BYJU's demonstrates exactly the launch rigor and cross-team coordination Clever needs.
-- Biggest gap: Contract sponsorship friction: H1B visa timeline may not align cleanly with 6-month interim engagement, and part-time hours could create compliance complexity for large company.
-- Missing keywords: webinar delivery and presenter coaching, partner co-marketing program management, executive business reviews (EBRs), admin/IT buyer personas, cybersecurity messaging
+- Top signal: P&L ownership across 5 markets + proven GTM launch-to-optimization cycle (38% CAC improvement, 25% positioning-driven sales uplift) mirrors Affirm's high-impact initiative expectation.
+- Biggest gap: No stated experience in fintech, B2B payments, or commerce platforms; EdTech D2C is conceptually adjacent but domain knowledge gap is real for first 60 days.
+- Missing keywords: B2B payments, fintech, merchant strategy, commerce platform, customer research methodology
+
+### 52 -- Sales Enablement Manager @ Brex (New York, New York, United States)
+**Stretch** -- Strong GTM and sales enablement fundamentals, but lacks direct post-sales/CSM experience and customer success motion required for this role.
+[View posting](https://www.brex.com/careers/8999285002?gh_jid=8999285002)
+
+- Top signal: Rebuilt sales onboarding and enablement systems with 42% productivity uplift at PlanetSpark; designed multi-channel GTM sequences and cross-functional training at scale.
+- Biggest gap: No post-sales, customer success, or retention revenue ownership; experience is acquisition and growth funnel, not lifecycle expansion and churn reduction.
+- Missing keywords: Customer Success / CSM experience, Renewal and expansion plays, Customer retention / churn mitigation, Strategic Business Reviews (SBR), Post-sales or account management leadership
+
+### 42 -- Organic Growth Manager @ Talentpluto ()
+**Stretch** -- Strong GTM background but organic growth role likely emphasizes SEO/content—not Raunak's core strength—and company size raises H1B sponsorship concerns.
+[View posting](https://apply.workable.com/j/DB2E47E096)
+
+- Top signal: Proven ability to redesign GTM positioning and funnel strategy, lifting acquisition 38% and driving 25% sales growth through segmentation and messaging fit.
+- Biggest gap: Profile centers on paid/ABM/demand gen and P&L ownership, not organic-only or content-driven growth; H1B sponsorship risk unclear for undisclosed-stage startup.
+- Missing keywords: SEO, content marketing, organic acquisition, inbound marketing, content strategy
 
 ## Top 15 all-time
 
