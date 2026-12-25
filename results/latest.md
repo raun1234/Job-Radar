@@ -1,35 +1,27 @@
 # Job Radar
 
-Run: 2026-12-24T19:22:47.476362+00:00
+Run: 2026-12-25T19:11:32.324615+00:00
 
-Companies: 304 checked, 282 connected, 22 failed
-Estimated spend this run: $0.0205
+Companies: 304 checked, 281 connected, 23 failed
+Estimated spend this run: $0.0132
 
-## New this run (3)
+## New this run (2)
 
-### 76 -- Product Marketing Lead @ Affirm (Remote US)
-**Strong Fit** -- Proven GTM ownership and cross-functional leadership in B2C align well; B2B payments/fintech domain gap is offset by demonstrated product launch execution and merchant-facing strategy work.
-[View posting](https://job-boards.greenhouse.io/affirm/jobs/8236615003)
+### 68 -- Senior Product Marketing Manager @ Brex (San Francisco, California, United States)
+**Worth Applying** -- Strong GTM and positioning chops, but fintech/payments domain gap and no demonstrated AI tooling depth (Claude Code, Codex) create material misalignment.
+[View posting](https://www.brex.com/careers/8999765002?gh_jid=8999765002)
 
-- Top signal: P&L ownership across 5 markets + proven GTM launch-to-optimization cycle (38% CAC improvement, 25% positioning-driven sales uplift) mirrors Affirm's high-impact initiative expectation.
-- Biggest gap: No stated experience in fintech, B2B payments, or commerce platforms; EdTech D2C is conceptually adjacent but domain knowledge gap is real for first 60 days.
-- Missing keywords: B2B payments, fintech, merchant strategy, commerce platform, customer research methodology
+- Top signal: Generative Engine Optimization research and AI platform familiarity show forward-thinking mindset; ABM and positioning redesign (25% lift) prove ability to move sales metrics.
+- Biggest gap: No hands-on fintech, payments, or embedded product experience, and no documented use of Claude Code, Codex, or similar AI development tools despite JD emphasizing daily AI tool building.
+- Missing keywords: Claude Code / Claude Design / Codex / Grok Build, fintech or payments industry, embedded finance or partner integrations, co-sell motion, daily AI workflow automation
 
-### 52 -- Sales Enablement Manager @ Brex (New York, New York, United States)
-**Stretch** -- Strong GTM and sales enablement fundamentals, but lacks direct post-sales/CSM experience and customer success motion required for this role.
-[View posting](https://www.brex.com/careers/8999285002?gh_jid=8999285002)
+### 48 -- Demand Generation Manager @ Talentpluto ()
+**Stretch** -- Strong GTM foundation but demand generation is narrower than candidate's broad product marketing and growth experience; small startup sponsorship risk unclear.
+[View posting](https://apply.workable.com/j/760ED97EF7)
 
-- Top signal: Rebuilt sales onboarding and enablement systems with 42% productivity uplift at PlanetSpark; designed multi-channel GTM sequences and cross-functional training at scale.
-- Biggest gap: No post-sales, customer success, or retention revenue ownership; experience is acquisition and growth funnel, not lifecycle expansion and churn reduction.
-- Missing keywords: Customer Success / CSM experience, Renewal and expansion plays, Customer retention / churn mitigation, Strategic Business Reviews (SBR), Post-sales or account management leadership
-
-### 42 -- Organic Growth Manager @ Talentpluto ()
-**Stretch** -- Strong GTM background but organic growth role likely emphasizes SEO/content—not Raunak's core strength—and company size raises H1B sponsorship concerns.
-[View posting](https://apply.workable.com/j/DB2E47E096)
-
-- Top signal: Proven ability to redesign GTM positioning and funnel strategy, lifting acquisition 38% and driving 25% sales growth through segmentation and messaging fit.
-- Biggest gap: Profile centers on paid/ABM/demand gen and P&L ownership, not organic-only or content-driven growth; H1B sponsorship risk unclear for undisclosed-stage startup.
-- Missing keywords: SEO, content marketing, organic acquisition, inbound marketing, content strategy
+- Top signal: Diagnostic funnel work, multi-lever GTM redesigns, and 38% acquisition lift prove demand-driving capability at scale across BYJU'S and PlanetSpark.
+- Biggest gap: No posting details provided; sponsorship appetite at talentpluto is unknown and poses real execution risk.
+- Missing keywords: demand generation campaign management, lead nurturing workflows, marketing automation platform (HubSpot, Marketo, etc.), event marketing / webinar strategy, conversion rate optimization (CRO) ownership
 
 ## Top 15 all-time
 
