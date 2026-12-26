@@ -525034,5 +525034,37 @@
   "wk:talentpluto:4F395B0511": {
     "skipped": true,
     "reason": "title"
+  },
+  "gh:anthropic:5519906008": {
+    "skipped": true,
+    "reason": "title"
+  },
+  "gh:anthropic:5516474008": {
+    "skipped": true,
+    "reason": "title"
+  },
+  "wk:talentpluto:CF062426B6": {
+    "skipped": true,
+    "reason": "title"
+  },
+  "wk:talentpluto:6C1429AF49": {
+    "skipped": true,
+    "reason": "title"
+  },
+  "wk:talentpluto:B10548FBA3": {
+    "scored": true,
+    "score": 48
+  },
+  "wk:talentpluto:F4199A0A7C": {
+    "scored": true,
+    "score": 48
+  },
+  "gh:scopely:5520218008": {
+    "skipped": true,
+    "reason": "title"
+  },
+  "gh:flexport:8466481": {
+    "skipped": true,
+    "reason": "title"
   }
 }

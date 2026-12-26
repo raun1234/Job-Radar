@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-25T19:11:32.321471+00:00",
+  "run_at": "2026-12-26T17:55:17.376938+00:00",
   "summary": {
     "total": 304,
-    "connected": 281,
-    "failed": 23,
-    "rate": "92%",
-    "estimated_spend": 0.0132,
-    "run_at": "2026-12-25T19:11:32.321471+00:00",
+    "connected": 282,
+    "failed": 22,
+    "rate": "93%",
+    "estimated_spend": 0.012,
+    "run_at": "2026-12-26T17:55:17.376938+00:00",
     "skip_counts": {
       "title": 6,
       "location": 0,
@@ -20,13 +20,13 @@
       "name": "Jobgether",
       "token": "jobgether",
       "ats": "lever",
-      "jobs_found": 3000
+      "jobs_found": 2462
     },
     {
       "name": "Anthropic",
       "token": "anthropic",
       "ats": "greenhouse",
-      "jobs_found": 736
+      "jobs_found": 738
     },
     {
       "name": "Stripe",
@@ -86,19 +86,19 @@
       "name": "Okta",
       "token": "okta",
       "ats": "greenhouse",
-      "jobs_found": 314
+      "jobs_found": 313
     },
     {
       "name": "Samsara",
       "token": "samsara",
       "ats": "greenhouse",
-      "jobs_found": 313
+      "jobs_found": 311
     },
     {
       "name": "Toast",
       "token": "toast",
       "ats": "greenhouse",
-      "jobs_found": 307
+      "jobs_found": 306
     },
     {
       "name": "Brex",
@@ -116,13 +116,13 @@
       "name": "Flexport",
       "token": "flexport",
       "ats": "greenhouse",
-      "jobs_found": 231
+      "jobs_found": 232
     },
     {
       "name": "Robinhood",
       "token": "robinhood",
       "ats": "greenhouse",
-      "jobs_found": 218
+      "jobs_found": 217
     },
     {
       "name": "Coinbase",
@@ -152,13 +152,13 @@
       "name": "Adyen",
       "token": "adyen",
       "ats": "greenhouse",
-      "jobs_found": 194
+      "jobs_found": 193
     },
     {
       "name": "Motive",
       "token": "gomotive",
       "ats": "greenhouse",
-      "jobs_found": 187
+      "jobs_found": 186
     },
     {
       "name": "Horizon3 AI",
@@ -194,7 +194,7 @@
       "name": "Scopely",
       "token": "scopely",
       "ats": "greenhouse",
-      "jobs_found": 158
+      "jobs_found": 159
     },
     {
       "name": "Figma",
@@ -212,7 +212,7 @@
       "name": "Pinterest",
       "token": "pinterest",
       "ats": "greenhouse",
-      "jobs_found": 136
+      "jobs_found": 135
     },
     {
       "name": "10x Team",
@@ -224,7 +224,7 @@
       "name": "Netskope",
       "token": "netskope",
       "ats": "greenhouse",
-      "jobs_found": 132
+      "jobs_found": 131
     },
     {
       "name": "EliseAI",
@@ -248,7 +248,7 @@
       "name": "Klaviyo",
       "token": "klaviyo",
       "ats": "greenhouse",
-      "jobs_found": 114
+      "jobs_found": 113
     },
     {
       "name": "Twilio",
@@ -302,7 +302,7 @@
       "name": "Higgsfield AI",
       "token": "higgsfieldai",
       "ats": "ashby",
-      "jobs_found": 96
+      "jobs_found": 95
     },
     {
       "name": "Gusto",
@@ -374,6 +374,12 @@
       "name": "Gen Digital",
       "token": "gen-digital",
       "ats": "ashby",
+      "jobs_found": 73
+    },
+    {
+      "name": "PointClickCare",
+      "token": "pointclickcare",
+      "ats": "lever",
       "jobs_found": 73
     },
     {
@@ -1728,11 +1734,6 @@
       "name": "Cursor",
       "token": "cursor",
       "reason": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true"
-    },
-    {
-      "name": "PointClickCare",
-      "token": "pointclickcare",
-      "reason": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=10)"
     },
     {
       "name": "Abnormal Security",

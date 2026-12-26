@@ -31934,5 +31934,121 @@
     "deprioritized": false,
     "new_grad_program": false,
     "found_at": "2026-12-25T19:10:49.423238+00:00"
+  },
+  {
+    "job": {
+      "id": "wk:talentpluto:B10548FBA3",
+      "company": "talentpluto",
+      "title": "Growth Lead",
+      "location": "",
+      "url": "https://apply.workable.com/j/B10548FBA3",
+      "description": "",
+      "salary": "",
+      "work_type": "",
+      "seniority": "Lead",
+      "posted_at": "2026-12-26"
+    },
+    "result": {
+      "overall_score": 48,
+      "verdict": "Stretch",
+      "verdict_note": "Strong GTM and growth credentials in EdTech, but no HR/talent tech domain depth and sponsorship requirement creates meaningful friction for a Series A startup.",
+      "breakdown": [
+        {
+          "category": "Title & Seniority Match",
+          "score": 72,
+          "note": "Manager-level growth experience matches 'Growth Lead' level; P&L ownership and cross-functional leadership align, but title trajectory suggests AGM\u2192Director readiness."
+        },
+        {
+          "category": "Skills & Keyword Match",
+          "score": 68,
+          "note": "GTM strategy, D2C funnel, demand gen, and CRM expertise all present; missing named tools (HubSpot, Mixpanel, Amplitude) and no paid performance marketing quantified."
+        },
+        {
+          "category": "Domain & Industry Fit",
+          "score": 28,
+          "note": "Zero HR tech, talent acquisition, or recruitment platform experience; EdTech motion (B2C2B) differs substantially from B2B SaaS talent marketplace model."
+        },
+        {
+          "category": "Track Record Fit",
+          "score": 65,
+          "note": "Strong retention, conversion, and revenue metrics in EdTech; lacks hiring/marketplace growth, unit economics, or talent funnel examples."
+        },
+        {
+          "category": "Eligibility Fit",
+          "score": 25,
+          "note": "H1B sponsorship required; Series A startup context (likely sub-500 person) creates higher visa compliance risk and cost barrier versus large enterprise."
+        }
+      ],
+      "missing_keywords": [
+        "HR tech",
+        "talent marketplace",
+        "hiring funnel",
+        "recruitment platform",
+        "paid performance marketing"
+      ],
+      "top_signal": "P&L ownership across 5 markets + 38% customer acquisition lift demonstrates commercial credibility and funnel optimization at scale.",
+      "biggest_gap": "No talent tech or HR SaaS domain experience, and visa sponsorship friction for early-stage startup significantly limits fit."
+    },
+    "deprioritized": false,
+    "new_grad_program": false,
+    "found_at": "2026-12-26T17:54:41.877364+00:00"
+  },
+  {
+    "job": {
+      "id": "wk:talentpluto:F4199A0A7C",
+      "company": "talentpluto",
+      "title": "Growth Lead",
+      "location": "",
+      "url": "https://apply.workable.com/j/F4199A0A7C",
+      "description": "",
+      "salary": "",
+      "work_type": "",
+      "seniority": "Lead",
+      "posted_at": "2026-12-26"
+    },
+    "result": {
+      "overall_score": 48,
+      "verdict": "Stretch",
+      "verdict_note": "Strong GTM operator but EdTech-heavy background and visa requirement create friction for early-stage recruitment tech startup.",
+      "breakdown": [
+        {
+          "category": "Title & Seniority Match",
+          "score": 65,
+          "note": "AGM/Sr PM level fits Growth Lead, but startup equity/stage unclear; sponsorship risk for pre-Series B."
+        },
+        {
+          "category": "Skills & Keyword Match",
+          "score": 72,
+          "note": "GTM, D2C, funnel optimization, ABM, CRM, analytics strong; recruitment-specific GTM unknown."
+        },
+        {
+          "category": "Domain & Industry Fit",
+          "score": 35,
+          "note": "Pure EdTech operator; no recruitment SaaS, HR tech, or talent marketplace experience visible."
+        },
+        {
+          "category": "Track Record Fit",
+          "score": 55,
+          "note": "P&L, pipeline, retention wins are real; all quantified in EdTech; transferability to talent acquisition unproven."
+        },
+        {
+          "category": "Eligibility Fit",
+          "score": 25,
+          "note": "Requires H1B sponsorship; early-stage startup unlikely to sponsor without visa-ready candidate pool pressure."
+        }
+      ],
+      "missing_keywords": [
+        "talent acquisition GTM",
+        "recruitment funnel",
+        "HR tech",
+        "employer branding",
+        "candidate lifecycle"
+      ],
+      "top_signal": "P&L ownership across 5 markets + 38% CAC lift with multi-channel GTM redesign demonstrates commercial rigor and funnel architecture expertise.",
+      "biggest_gap": "Zero recruitment, HR tech, or talent marketplace domain exposure; visa sponsorship burden on early-stage startup likely disqualifying unless role explicitly welcomes it."
+    },
+    "deprioritized": false,
+    "new_grad_program": false,
+    "found_at": "2026-12-26T17:54:47.641781+00:00"
   }
 ]

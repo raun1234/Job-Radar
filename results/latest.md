@@ -1,27 +1,27 @@
 # Job Radar
 
-Run: 2026-12-25T19:11:32.324615+00:00
+Run: 2026-12-26T17:55:17.378248+00:00
 
-Companies: 304 checked, 281 connected, 23 failed
-Estimated spend this run: $0.0132
+Companies: 304 checked, 282 connected, 22 failed
+Estimated spend this run: $0.0120
 
 ## New this run (2)
 
-### 68 -- Senior Product Marketing Manager @ Brex (San Francisco, California, United States)
-**Worth Applying** -- Strong GTM and positioning chops, but fintech/payments domain gap and no demonstrated AI tooling depth (Claude Code, Codex) create material misalignment.
-[View posting](https://www.brex.com/careers/8999765002?gh_jid=8999765002)
+### 48 -- Growth Lead @ Talentpluto ()
+**Stretch** -- Strong GTM and growth credentials in EdTech, but no HR/talent tech domain depth and sponsorship requirement creates meaningful friction for a Series A startup.
+[View posting](https://apply.workable.com/j/B10548FBA3)
 
-- Top signal: Generative Engine Optimization research and AI platform familiarity show forward-thinking mindset; ABM and positioning redesign (25% lift) prove ability to move sales metrics.
-- Biggest gap: No hands-on fintech, payments, or embedded product experience, and no documented use of Claude Code, Codex, or similar AI development tools despite JD emphasizing daily AI tool building.
-- Missing keywords: Claude Code / Claude Design / Codex / Grok Build, fintech or payments industry, embedded finance or partner integrations, co-sell motion, daily AI workflow automation
+- Top signal: P&L ownership across 5 markets + 38% customer acquisition lift demonstrates commercial credibility and funnel optimization at scale.
+- Biggest gap: No talent tech or HR SaaS domain experience, and visa sponsorship friction for early-stage startup significantly limits fit.
+- Missing keywords: HR tech, talent marketplace, hiring funnel, recruitment platform, paid performance marketing
 
-### 48 -- Demand Generation Manager @ Talentpluto ()
-**Stretch** -- Strong GTM foundation but demand generation is narrower than candidate's broad product marketing and growth experience; small startup sponsorship risk unclear.
-[View posting](https://apply.workable.com/j/760ED97EF7)
+### 48 -- Growth Lead @ Talentpluto ()
+**Stretch** -- Strong GTM operator but EdTech-heavy background and visa requirement create friction for early-stage recruitment tech startup.
+[View posting](https://apply.workable.com/j/F4199A0A7C)
 
-- Top signal: Diagnostic funnel work, multi-lever GTM redesigns, and 38% acquisition lift prove demand-driving capability at scale across BYJU'S and PlanetSpark.
-- Biggest gap: No posting details provided; sponsorship appetite at talentpluto is unknown and poses real execution risk.
-- Missing keywords: demand generation campaign management, lead nurturing workflows, marketing automation platform (HubSpot, Marketo, etc.), event marketing / webinar strategy, conversion rate optimization (CRO) ownership
+- Top signal: P&L ownership across 5 markets + 38% CAC lift with multi-channel GTM redesign demonstrates commercial rigor and funnel architecture expertise.
+- Biggest gap: Zero recruitment, HR tech, or talent marketplace domain exposure; visa sponsorship burden on early-stage startup likely disqualifying unless role explicitly welcomes it.
+- Missing keywords: talent acquisition GTM, recruitment funnel, HR tech, employer branding, candidate lifecycle
 
 ## Top 15 all-time
 
