@@ -1,27 +1,11 @@
 # Job Radar
 
-Run: 2026-12-26T17:55:17.378248+00:00
+Run: 2026-12-27T18:21:02.853515+00:00
 
-Companies: 304 checked, 282 connected, 22 failed
-Estimated spend this run: $0.0120
+Companies: 304 checked, 281 connected, 23 failed
+Estimated spend this run: $0.0000
 
-## New this run (2)
-
-### 48 -- Growth Lead @ Talentpluto ()
-**Stretch** -- Strong GTM and growth credentials in EdTech, but no HR/talent tech domain depth and sponsorship requirement creates meaningful friction for a Series A startup.
-[View posting](https://apply.workable.com/j/B10548FBA3)
-
-- Top signal: P&L ownership across 5 markets + 38% customer acquisition lift demonstrates commercial credibility and funnel optimization at scale.
-- Biggest gap: No talent tech or HR SaaS domain experience, and visa sponsorship friction for early-stage startup significantly limits fit.
-- Missing keywords: HR tech, talent marketplace, hiring funnel, recruitment platform, paid performance marketing
-
-### 48 -- Growth Lead @ Talentpluto ()
-**Stretch** -- Strong GTM operator but EdTech-heavy background and visa requirement create friction for early-stage recruitment tech startup.
-[View posting](https://apply.workable.com/j/F4199A0A7C)
-
-- Top signal: P&L ownership across 5 markets + 38% CAC lift with multi-channel GTM redesign demonstrates commercial rigor and funnel architecture expertise.
-- Biggest gap: Zero recruitment, HR tech, or talent marketplace domain exposure; visa sponsorship burden on early-stage startup likely disqualifying unless role explicitly welcomes it.
-- Missing keywords: talent acquisition GTM, recruitment funnel, HR tech, employer branding, candidate lifecycle
+## No new matching postings this run.
 
 ## Top 15 all-time
 
