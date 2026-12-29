@@ -1,27 +1,19 @@
 # Job Radar
 
-Run: 2026-12-28T23:11:42.437895+00:00
+Run: 2026-12-29T20:36:45.353069+00:00
 
-Companies: 304 checked, 282 connected, 22 failed
-Estimated spend this run: $0.0145
+Companies: 304 checked, 281 connected, 23 failed
+Estimated spend this run: $0.0072
 
-## New this run (2)
+## New this run (1)
 
-### 68 -- Organic Growth Marketing Manager/ SEO & AEO Manager @ Ripple (Chicago, Illinois, United States)
-**Worth Applying** -- Strong GEO/AEO expertise and funnel optimization chops, but lacks direct SEO agency management and B2B SaaS web growth track record.
-[View posting](https://ripple.com/careers/all-jobs/job/8511587?gh_jid=8511587)
+### 71 -- Senior Demand Generation Manager, Post Sales - Q42026 - 730 @ Customerio (Americas Remote)
+**Worth Applying** -- Strong demand gen and funnel optimization experience, but post-sales expansion focus and in-app messaging depth require translation from D2C/growth background.
+[View posting](https://job-boards.greenhouse.io/customerio/jobs/8518376)
 
-- Top signal: Only Manager-level GTM candidate with proven hands-on GEO audit framework and AI platform visibility work across 7 engines—directly applicable to AEO mandate.
-- Biggest gap: No B2B SaaS or regulated-industry web growth execution history, no technical SEO chops or agency vendor management demonstrated, missing named tools (VWO, Optimizely, Sanity).
-- Missing keywords: technical SEO mastery, agency management experience, GA4 / Search Console deep proficiency, VWO or Optimizely hands-on, fintech or crypto background
-
-### 51 -- Organic Growth Marketing Manager/ SEO & AEO Manager @ Ripple (New York, NY, United States)
-**Stretch** -- Strong GEO research and growth GTM background, but lacks hands-on SEO execution depth, technical tooling, and B2B SaaS web growth track record.
-[View posting](https://ripple.com/careers/all-jobs/job/8511566?gh_jid=8511566)
-
-- Top signal: Only manager-level candidate with hands-on GEO research across 7 AI platforms; directly applicable to AEO ownership.
-- Biggest gap: Profile shows zero organic search execution, agency management, or technical tooling (GA4, Tag Manager, VWO, Sanity CMS) that are core to this individual contributor role; EdTech domain does not translate to B2B fintech pipeline motion.
-- Missing keywords: SEO execution and ranking improvements, VWO or Optimizely A/B testing experience, GA4 and Search Console reporting, Technical SEO (indexing, redirects, schema), B2B SaaS or fintech pipeline marketing
+- Top signal: 38% CAC lift + 40% retention improvement at PlanetSpark, plus CRM/funnel analytics expertise and proven cross-functional leadership at scale.
+- Biggest gap: No demonstrated ownership of expansion pipeline, ARR targets, or post-sales motion; experience is acquisition and D2C, not upsell and expansion.
+- Missing keywords: Expansion revenue / ARR ownership, In-app messaging platforms, Post-sales / retention-to-expansion motion, Upmarket account segmentation, Survey-to-call cadence design
 
 ## Top 15 all-time
 
