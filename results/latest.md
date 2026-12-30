@@ -1,19 +1,11 @@
 # Job Radar
 
-Run: 2026-12-29T20:36:45.353069+00:00
+Run: 2026-12-30T23:34:56.911285+00:00
 
-Companies: 304 checked, 281 connected, 23 failed
-Estimated spend this run: $0.0072
+Companies: 304 checked, 280 connected, 24 failed
+Estimated spend this run: $0.0000
 
-## New this run (1)
-
-### 71 -- Senior Demand Generation Manager, Post Sales - Q42026 - 730 @ Customerio (Americas Remote)
-**Worth Applying** -- Strong demand gen and funnel optimization experience, but post-sales expansion focus and in-app messaging depth require translation from D2C/growth background.
-[View posting](https://job-boards.greenhouse.io/customerio/jobs/8518376)
-
-- Top signal: 38% CAC lift + 40% retention improvement at PlanetSpark, plus CRM/funnel analytics expertise and proven cross-functional leadership at scale.
-- Biggest gap: No demonstrated ownership of expansion pipeline, ARR targets, or post-sales motion; experience is acquisition and D2C, not upsell and expansion.
-- Missing keywords: Expansion revenue / ARR ownership, In-app messaging platforms, Post-sales / retention-to-expansion motion, Upmarket account segmentation, Survey-to-call cadence design
+## No new matching postings this run.
 
 ## Top 15 all-time
 
